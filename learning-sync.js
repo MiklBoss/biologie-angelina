@@ -81,20 +81,20 @@
     return flushFlight;
   }
   function id(){return crypto.randomUUID();}
-  function begin(list,{rev=false,picture=false,exam=false,animal=0}={}){
+  function begin(list,{rev=false,picture=false,exam=false,animal=0,masteryTopic=null}={}){
     const topics=[...new Set(list.map(item=>item.t))];
-    return {event_id:id(),attempt_id:id(),lesson_id:rev?'review:all':exam?'exam:'+animal:
+    return {event_id:id(),attempt_id:id(),xp_epoch:connection?.xp_epoch||null,lesson_id:masteryTopic?'mastery:'+masteryTopic:rev?'review:all':exam?'exam:'+animal:
       picture?'diagram:'+topics[0]:topics.length===1?'quiz:topic-'+topics[0]:'mix:all'};
   }
   async function complete(round){
     const identity=round.familyAttempt;
     if(!identity)throw new Error('missing_attempt_identity');
     // No answer texts are collected. Review correctness is not independent mastery.
-    const event={schema_version:1,...identity,child_id:CHILD,app_id:APP,
+    const event={schema_version:2,...identity,child_id:CHILD,app_id:APP,evidence:round.evidence||[],
       material_version:'bio-cat-dog-20261205-v1',event_type:'lesson_completed',
       device_time:round.familyCompletedAt||(round.familyCompletedAt=new Date().toISOString()),
       result:{task_count:round.list.length,independent_correct:round.rev?null:round.right,
-        answer_count:round.results.length,hints:null,completed:true,active_seconds:null}};
+        answer_count:round.results.length,hints:0,completed:true,active_seconds:null}};
     const existing=await transaction('events','readonly',s=>s.get(event.event_id));
     if(!existing)await put({event_id:event.event_id,event,status:'pending',retries:0,next_at:0,error:null});
     await update();
@@ -114,10 +114,17 @@
     for(const row of await all())if(row.status!=='synced'){row.status='pending';row.next_at=0;row.error=null;await put(row);}
     await update();
   }).then(flush);}
+  async function refreshPolicy(){
+    if(!connection||!navigator.onLine)return;
+    try{
+      const response=await fetch(connection.url+'/v1/device',{headers:{Authorization:'Bearer '+connection.token},cache:'no-store',credentials:'omit'});
+      if(response.ok){connection={...connection,...await response.json()};await setting('connection',connection);}
+    }catch{}
+  }
   async function init(){
     box=document.createElement('section');box.setAttribute('aria-label','Familienprofil und Synchronisierung');
     box.style.cssText='max-width:980px;margin:12px auto;padding:14px;box-sizing:border-box;border:1px solid #aebfb2;border-radius:12px;background:#edf3e8;color:#16383a';
-    box.innerHTML='<strong>Familienprofil: Angelina · Biologie</strong><p>Deine abgeschlossenen Übungen werden für deine Eltern gespeichert. Familien-XP sind noch nicht eingeschaltet.</p><p data-status role="status" aria-live="polite"></p><button type="button" data-retry>Jetzt synchronisieren</button> <details><summary>Verbindung · für Eltern</summary><form><label>Server (HTTPS) <input name="server" type="url" required placeholder="https://…/learning"></label><label> Einmaliger Verbindungscode <input name="code" type="password" autocomplete="off" required></label> <button>Verbinden</button></form><p data-connection-error role="alert"></p><p>Ein Code verbindet nur dieses Profil mit dieser App. Keine Google-Anmeldung nötig. Vor dem Löschen von Browserdaten synchronisieren: eine noch lokale Warteschlange kann sonst verloren gehen.</p><pre data-diagnostics></pre></details>';
+    box.innerHTML='<strong>Familienprofil: Angelina · Biologie</strong><p>Deine abgeschlossenen Übungen werden für deine Eltern gespeichert. Familien-XP: Lektion 3, Klassenarbeit 5, Thema 20 — nur einmal pro Inhalt. Alte Übungen werden nicht nachträglich belohnt.</p><p data-status role="status" aria-live="polite"></p><button type="button" data-retry>Jetzt synchronisieren</button> <details><summary>Verbindung · für Eltern</summary><form><label>Server (HTTPS) <input name="server" type="url" required placeholder="https://…/learning"></label><label> Einmaliger Verbindungscode <input name="code" type="password" autocomplete="off" required></label> <button>Verbinden</button></form><p data-connection-error role="alert"></p><p>Ein Code verbindet nur dieses Profil mit dieser App. Keine Google-Anmeldung nötig. Vor dem Löschen von Browserdaten synchronisieren: eine noch lokale Warteschlange kann sonst verloren gehen.</p><pre data-diagnostics></pre></details>';
     const target=document.querySelector('main')||document.body;target.prepend(box);status=box.querySelector('[data-status]');
     const form=box.querySelector('form');
     try{connection=await setting('connection');if(connection)form.elements.server.value=connection.url;}catch{}
@@ -128,8 +135,8 @@
     box.querySelector('[data-retry]').onclick=async()=>{
       try{await exclusive(async()=>{for(const row of await all())if(row.status!=='synced'){row.status='pending';row.next_at=0;await put(row);}});await flush();}catch{await update();}
     };
-    await update();flush();setInterval(flush,15000);
-    addEventListener('online',flush);document.addEventListener('visibilitychange',()=>{if(!document.hidden)flush();});
+    await refreshPolicy();await update();flush();setInterval(flush,15000);
+    addEventListener('online',()=>{refreshPolicy();flush();});document.addEventListener('visibilitychange',()=>{if(!document.hidden){refreshPolicy();flush();}});
   }
   window.FamilyLearning={begin,complete};
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
