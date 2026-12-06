@@ -1,5 +1,6 @@
-const CACHE = 'biologie-pwa-572c33a12ce8';
-const PREFIX = 'biologie-pwa-';
+// GitHub Pages apps share an origin; keep each repository's offline files separate.
+const PREFIX = 'biologie-pwa:' + new URL(self.registration.scope).pathname + ':';
+const CACHE = PREFIX + '572c33a12ce8';
 const ASSETS = ['./', './index.html', './Biologie_Klasse5_Illustrationen.html', './pwa.js', './learning-sync.js', './learning-assessments.js', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)));
