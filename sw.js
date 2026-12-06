@@ -1,6 +1,6 @@
-const CACHE = 'biologie-pwa-47537722649c';
+const CACHE = 'biologie-pwa-c07348225e6f';
 const PREFIX = 'biologie-pwa-';
-const ASSETS = ['./', './index.html', './Biologie_Klasse5_Illustrationen.html', './pwa.js', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
+const ASSETS = ['./', './index.html', './Biologie_Klasse5_Illustrationen.html', './pwa.js', './learning-sync.js', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)));
 });

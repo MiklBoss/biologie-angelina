@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const read=name=>fs.readFileSync(path.join(root,name));
+fs.writeFileSync(path.join(root,'Biologie_Klasse5_Illustrationen.html'),read('index.html'));
+const hash=crypto.createHash('sha256');
+for(const name of ['index.html','learning-sync.js','pwa.js','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'])hash.update(read(name));
+const version=hash.digest('hex').slice(0,12);
+fs.writeFileSync(path.join(root,'sw.js'),read('sw.js').toString().replace(/const CACHE = 'biologie-pwa-[a-f0-9]+';/,`const CACHE = 'biologie-pwa-${version}';`));
+console.log('PWA cache:',version);
