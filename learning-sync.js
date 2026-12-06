@@ -58,7 +58,7 @@
     try{
       connection=await setting('connection');
       if(!connection || !navigator.onLine)return;
-      for(const row of await all()){
+      for(const row of (await all()).sort((a,b)=>a.event.device_time.localeCompare(b.event.device_time))){
         if(row.status!=='pending'||row.next_at>Date.now()||row.event.child_id!==connection.child_id)continue;
         try{
           const ack=await send('v1/events',row.event,connection.token);
@@ -138,6 +138,11 @@
     await refreshPolicy();await update();flush();setInterval(flush,15000);
     addEventListener('online',()=>{refreshPolicy();flush();});document.addEventListener('visibilitychange',()=>{if(!document.hidden){refreshPolicy();flush();}});
   }
-  window.FamilyLearning={begin,complete};
+  async function requireMastery(topic){
+    if(!connection||!navigator.onLine)throw new Error('Verbinde dich zuerst und synchronisiere die vier Lektionen dieses Themas.');
+    const response=await fetch(connection.url+'/v1/requirements?topic=bio.'+topic,{headers:{Authorization:'Bearer '+connection.token},cache:'no-store',credentials:'omit'});
+    if(!response.ok||!(await response.json()).ready)throw new Error('Zuerst alle vier Lektionen abschließen und synchronisieren. Die Verarbeitung kann bis zu einer Minute dauern.');
+  }
+  window.FamilyLearning={begin,complete,requireMastery};
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
