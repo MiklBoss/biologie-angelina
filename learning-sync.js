@@ -219,10 +219,12 @@
     box.prepend(dialog);
   }
   async function init(){
-    box=document.createElement('section');box.setAttribute('aria-label','Familienprofil und Synchronisierung');
-    box.style.cssText='max-width:980px;margin:12px auto;padding:14px;box-sizing:border-box;border:1px solid #aebfb2;border-radius:12px;background:#edf3e8;color:#16383a';
+    const shell=document.createElement('aside');shell.className='family-learning-profile';shell.style.cssText='max-width:980px;margin:8px auto;color:#41515d;font:16px/1.5 system-ui';
+    const disclosure=document.createElement('details');disclosure.innerHTML='<summary style="cursor:pointer;padding:6px 10px">Familienprofil</summary>';
+    box=document.createElement('div');box.setAttribute('aria-label','Familienprofil und Synchronisierung');
+    box.style.cssText='padding:14px;box-sizing:border-box;border:1px solid #d5dce1;border-radius:10px;background:#fff;color:#263842';
     box.innerHTML='<strong>Familienprofil: Angelina · Biologie</strong><p>Deine abgeschlossenen Übungen werden für deine Eltern gespeichert. Familien-XP: Lektion 3, Klassenarbeit 5, Thema 20 — nur einmal pro Inhalt. Alte Übungen werden nicht nachträglich belohnt.</p><p data-auto>Automatische Synchronisierung: Ergebnisse werden nach jeder abgeschlossenen Lektion selbstständig gesendet. Offline bleiben sie gespeichert und werden beim nächsten Öffnen mit Internet übertragen. Du musst nichts drücken.</p><p data-status role="status" aria-live="polite"></p><details><summary>Verbindung · für Eltern</summary><form><label>Server (HTTPS) <input name="server" type="url" required placeholder="https://…/learning"></label><label> Einmaliger Verbindungscode <input name="code" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" required></label> <button>Verbinden</button></form><p data-connection-error role="alert"></p><p>Ein Code verbindet nur dieses Profil mit dieser App. Keine Google-Anmeldung nötig. Vor dem Löschen von Browserdaten die automatische Übertragung abwarten.</p><button type="button" data-retry>Übertragung erneut versuchen · für Eltern</button><pre data-diagnostics></pre></details>';
-    const target=document.querySelector('main')||document.body;target.prepend(box);status=box.querySelector('[data-status]');
+    const target=document.querySelector('main')||document.body;disclosure.append(box);shell.append(disclosure);target.prepend(shell);status=box.querySelector('[data-status]');
     const form=box.querySelector('form');
     box.querySelector('details').append(transferUi());
     try{connection=await setting('connection');serverHint=await setting('server_hint')||null;
