@@ -3,7 +3,7 @@
   'use strict';
   const APP='biologie-klasse5', CHILD='angelina', DB='family-learning-biologie-v1';
   const PROGRESS='biologie-klasse5-v2', APPLY='family-learning-transfer-apply', TARGET='https://miklboss.github.io/biologie-angelina/';
-  let connection=null, box=null, status=null, serial=Promise.resolve(), flushFlight=null, serverHint=null;
+  let connection=null, box=null, status=null, serial=Promise.resolve(), flushFlight=null, serverHint=null, syncAgain=false;
   // Transfer between origins (server pilot -> GitHub Pages). Runs synchronously before the lesson
   // script reads localStorage, so the reload's pagehide save cannot overwrite the imported progress.
   function mergeProgress(target,source){
@@ -101,9 +101,17 @@
     }catch{ /* Durable records stay untouched; update() shows local storage errors. */ }
     finally{await update();}
   }
-  function flush(){
-    if(!flushFlight)flushFlight=exclusive(performFlush).finally(()=>{flushFlight=null;});
+  function flush(again=false){
+    if(flushFlight){if(again===true)syncAgain=true;return flushFlight;}
+    flushFlight=exclusive(performFlush).finally(()=>{flushFlight=null;if(syncAgain){syncAgain=false;flush();}});
     return flushFlight;
+  }
+  async function wake(){
+    if(!navigator.onLine)return update();
+    try{
+      await exclusive(async()=>{for(const row of await all())if(row.status==='pending'&&row.next_at>Date.now()){row.next_at=0;await put(row);}});
+      flush(true);refreshPolicy();
+    }catch{await update();}
   }
   function id(){return crypto.randomUUID();}
   function begin(list,{rev=false,picture=false,exam=false,animal=0,masteryTopic=null}={}){
@@ -123,7 +131,7 @@
     const existing=await transaction('events','readonly',s=>s.get(event.event_id));
     if(!existing)await put({event_id:event.event_id,event,status:'pending',retries:0,next_at:0,error:null});
     await update();
-    flush();
+    flush(true);
   }
   async function connectTo(url,code){return exclusive(async()=>{
     const parsed=new URL(url);
@@ -213,7 +221,7 @@
   async function init(){
     box=document.createElement('section');box.setAttribute('aria-label','Familienprofil und Synchronisierung');
     box.style.cssText='max-width:980px;margin:12px auto;padding:14px;box-sizing:border-box;border:1px solid #aebfb2;border-radius:12px;background:#edf3e8;color:#16383a';
-    box.innerHTML='<strong>Familienprofil: Angelina · Biologie</strong><p>Deine abgeschlossenen Übungen werden für deine Eltern gespeichert. Familien-XP: Lektion 3, Klassenarbeit 5, Thema 20 — nur einmal pro Inhalt. Alte Übungen werden nicht nachträglich belohnt.</p><p data-status role="status" aria-live="polite"></p><button type="button" data-retry>Jetzt synchronisieren</button> <details><summary>Verbindung · für Eltern</summary><form><label>Server (HTTPS) <input name="server" type="url" required placeholder="https://…/learning"></label><label> Einmaliger Verbindungscode <input name="code" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" required></label> <button>Verbinden</button></form><p data-connection-error role="alert"></p><p>Ein Code verbindet nur dieses Profil mit dieser App. Keine Google-Anmeldung nötig. Vor dem Löschen von Browserdaten synchronisieren: eine noch lokale Warteschlange kann sonst verloren gehen.</p><pre data-diagnostics></pre></details>';
+    box.innerHTML='<strong>Familienprofil: Angelina · Biologie</strong><p>Deine abgeschlossenen Übungen werden für deine Eltern gespeichert. Familien-XP: Lektion 3, Klassenarbeit 5, Thema 20 — nur einmal pro Inhalt. Alte Übungen werden nicht nachträglich belohnt.</p><p data-auto>Automatische Synchronisierung: Ergebnisse werden nach jeder abgeschlossenen Lektion selbstständig gesendet. Offline bleiben sie gespeichert und werden beim nächsten Öffnen mit Internet übertragen. Du musst nichts drücken.</p><p data-status role="status" aria-live="polite"></p><details><summary>Verbindung · für Eltern</summary><form><label>Server (HTTPS) <input name="server" type="url" required placeholder="https://…/learning"></label><label> Einmaliger Verbindungscode <input name="code" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" required></label> <button>Verbinden</button></form><p data-connection-error role="alert"></p><p>Ein Code verbindet nur dieses Profil mit dieser App. Keine Google-Anmeldung nötig. Vor dem Löschen von Browserdaten die automatische Übertragung abwarten.</p><button type="button" data-retry>Übertragung erneut versuchen · für Eltern</button><pre data-diagnostics></pre></details>';
     const target=document.querySelector('main')||document.body;target.prepend(box);status=box.querySelector('[data-status]');
     const form=box.querySelector('form');
     box.querySelector('details').append(transferUi());
@@ -230,8 +238,9 @@
     box.querySelector('[data-retry]').onclick=async()=>{
       try{await exclusive(async()=>{for(const row of await all())if(row.status!=='synced'){row.status='pending';row.next_at=0;await put(row);}});await flush();}catch{await update();}
     };
-    await refreshPolicy();await update();flush();setInterval(flush,15000);
-    addEventListener('online',()=>{refreshPolicy();flush();});document.addEventListener('visibilitychange',()=>{if(!document.hidden){refreshPolicy();flush();}});
+    await refreshPolicy();await update();wake();setInterval(flush,15000);
+    addEventListener('online',wake);addEventListener('pageshow',wake);addEventListener('focus',wake);
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden)wake();});
   }
   async function requireMastery(topic){
     if(!connection||!navigator.onLine)throw new Error('Verbinde dich zuerst und synchronisiere die vier Lektionen dieses Themas.');
