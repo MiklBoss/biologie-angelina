@@ -1,12 +1,14 @@
+// Preserve the two existing addresses. Stamp only the family SDK and this PWA cache.
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
-import path from 'node:path';
-const root=path.dirname(fileURLToPath(import.meta.url));
-const read=name=>fs.readFileSync(path.join(root,name));
-fs.writeFileSync(path.join(root,'Biologie_Klasse5_Illustrationen.html'),read('index.html'));
-const hash=crypto.createHash('sha256');
-for(const name of ['index.html','learning-sync.js','learning-assessments.js','pwa.js','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'])hash.update(read(name));
-const version=hash.digest('hex').slice(0,12);
-fs.writeFileSync(path.join(root,'sw.js'),read('sw.js').toString().replace(/const CACHE = 'biologie-pwa-[a-f0-9]+';/,`const CACHE = 'biologie-pwa-${version}';`));
-console.log('PWA cache:',version);
+process.chdir(fileURLToPath(new URL('.',import.meta.url)));
+const hash=data=>crypto.createHash('sha256').update(data).digest('hex').slice(0,12);
+const sdk=fs.readFileSync('learning-sync.js');
+fs.writeFileSync('learning-sync-device.js',sdk);
+const stamp=s=>s.replace(/learning-sync-device\.js\?v=[\da-f]+/g,'learning-sync-device.js?v='+hash(sdk));
+for(const file of ['index.html','Biologie_Klasse5_Illustrationen.html'])fs.writeFileSync(file,stamp(fs.readFileSync(file,'utf8')));
+const sw=stamp(fs.readFileSync('sw.js','utf8')).replace(/device-[\da-f]{12}'/,"device-BUILD'");
+const assets=JSON.parse(sw.match(/const ASSETS = (\[.*\]);/)[1]);
+const data=Buffer.concat([Buffer.from(sw),...assets.filter(f=>f!=='./').map(f=>fs.readFileSync(f.split('?')[0]))]);
+fs.writeFileSync('sw.js',sw.replace('device-BUILD', 'device-'+hash(data)));
