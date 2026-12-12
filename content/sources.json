@@ -1,0 +1,99 @@
+{
+ "version": "sources-2026-12-12",
+ "illustrations": [
+  {
+   "id": "photo-mensch",
+   "title": "Skelett eines Menschen (Museumsfoto, von vorn) – Hauptbild im Atlas (Mensch)",
+   "author": "Emőke Dénes",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Em_-_Human_skeleton.jpg",
+   "file": "img/atlas/mensch.jpg",
+   "edit": "zugeschnitten, verkleinert, Schild entfernt",
+   "check": "Echtes Präparat bzw. wissenschaftliche Tafel. Klickzonen von BioQuest eingezeichnet und mit Knochenlage verglichen (tools/atlas-zones.py). Kein KI-Bild."
+  },
+  {
+   "id": "photo-katze",
+   "title": "Skelett einer Hauskatze (Museumsfoto) – Hauptbild im Atlas (Katze)",
+   "author": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Cat_skeleton.jpg",
+   "file": "img/atlas/katze.jpg",
+   "edit": "zugeschnitten, verkleinert",
+   "check": "Echtes Präparat bzw. wissenschaftliche Tafel. Klickzonen von BioQuest eingezeichnet und mit Knochenlage verglichen (tools/atlas-zones.py). Kein KI-Bild."
+  },
+  {
+   "id": "photo-pferd",
+   "title": "Skelett eines Pferdes (Museumsfoto) – Hauptbild im Atlas (Pferd)",
+   "author": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Horse_skeleton_at_MAV-USP.jpg",
+   "file": "img/atlas/pferd.jpg",
+   "edit": "zugeschnitten, verkleinert",
+   "check": "Echtes Präparat bzw. wissenschaftliche Tafel. Klickzonen von BioQuest eingezeichnet und mit Knochenlage verglichen (tools/atlas-zones.py). Kein KI-Bild."
+  },
+  {
+   "id": "photo-hund",
+   "title": "Skelett eines Hundes (seitlich) – Hauptbild im Atlas (Hund)",
+   "author": "Wilhelm Ellenberger, Hermann Baum (Handbuch der Anatomie der Tiere für Künstler)",
+   "license": "Public domain (PD-old)",
+   "url": "https://commons.wikimedia.org/wiki/File:Dog_anatomy_lateral_skeleton_view_(full).jpg",
+   "file": "img/atlas/hund.jpg",
+   "edit": "zugeschnitten, verkleinert",
+   "check": "Echtes Präparat bzw. wissenschaftliche Tafel. Klickzonen von BioQuest eingezeichnet und mit Knochenlage verglichen (tools/atlas-zones.py). Kein KI-Bild."
+  },
+  {
+   "id": "atlas-schematic",
+   "title": "Skelett-Atlas Mensch, Hund, Katze, Pferd (bioquest/skeletons.js)",
+   "author": "BioQuest (eigene Zeichnung, generiert aus Koordinaten)",
+   "license": "Eigene Darstellung, frei für die Familie; keine Fremdbilder",
+   "check": "Knochenzahl und Lage geprüft: Halswirbel 7 (alle), Brust-/Lendenwirbel Mensch 12/5, Hund 13/7, Katze 13/7, Pferd 18/6; Rippenpaare = Brustwirbel; Pferd: Elle und Wadenbein reduziert, Röhrbein mit Griffelbeinen, eine Zehe im Huf; Schlüsselbein: Mensch ja, Katze rudimentär, Hund/Pferd fehlend. Didaktisch vereinfacht (Hand-/Fußwurzel als Gruppen).",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "diagram-gelenk",
+   "title": "Schema Gelenk",
+   "author": "BioQuest (eigene Zeichnung)",
+   "license": "Eigene Darstellung",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "diagram-arm",
+   "title": "Schema Bizeps/Trizeps mit Animation",
+   "author": "BioQuest (eigene Zeichnung)",
+   "license": "Eigene Darstellung",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "diagram-gang",
+   "title": "Schema Fußhaltungen",
+   "author": "BioQuest (eigene Zeichnung)",
+   "license": "Eigene Darstellung",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "legacy-textbook",
+   "title": "8 naturkundliche Illustrationen Katze/Hund (tierwelt.html)",
+   "author": "aus dem bisherigen Lerntrainer übernommen",
+   "license": "Herkunft im bisherigen Repository nicht dokumentiert – prüfen",
+   "verified": null
+  }
+ ],
+ "facts": [
+  {
+   "topic": "Wirbelzahlen Haussäugetiere",
+   "ref": "Nickel, Schummer, Seiferle: Lehrbuch der Anatomie der Haustiere, Bd. 1 (Bewegungsapparat); König/Liebich: Anatomie der Haussäugetiere"
+  },
+  {
+   "topic": "Skelett des Menschen",
+   "ref": "Schulbuch-Standard (Natura, Prisma Biologie 5/6, Klett/Cornelsen); Sobotta-Atlas"
+  },
+  {
+   "topic": "Fußhaltungen, Huftiere",
+   "ref": "König/Liebich: Anatomie der Haussäugetiere"
+  },
+  {
+   "topic": "Lehrplanbezug",
+   "ref": "KLP RS Biologie NRW 2011, Inhaltsfelder 1–4 und Sexualerziehung"
+  }
+ ]
+}

@@ -1,34 +1,50 @@
-// Replace only this app's static cache. No reload of an active lesson or draft.
+// GitHub Pages apps share an origin; keep each repository's offline files separate.
+// One build id per release (build-cache.mjs). Pages request "<file>?v=<build>" and this worker matches
+// those URLs exactly, so files of different releases are never mixed.
 const PREFIX = 'biologie-pwa:' + new URL(self.registration.scope).pathname + ':';
-const CACHE = PREFIX + 'device-e2a28fb92668';
-const ASSETS = ["./", "./index.html", "./Biologie_Klasse5_Illustrationen.html", "./pwa.js", "./learning-sync.js", "./learning-assessments.js", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./learning-sync-device.js?v=8e48571ac7b6", "./vendor/jsQR-1.4.0.js"];
-self.addEventListener('install',event=>event.waitUntil(
-  caches.open(CACHE).then(cache=>cache.addAll(ASSETS.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())
-));
-self.addEventListener('activate',event=>event.waitUntil((async()=>{
-  // Only application resources are replaced. IndexedDB and localStorage stay intact.
-  for(const name of await caches.keys())if(name.startsWith(PREFIX)&&name!==CACHE)await caches.delete(name);
-  await self.clients.claim();
-})()));
-self.addEventListener('fetch',event=>{
-  const request=event.request,url=new URL(request.url);
-  if(request.method!=='GET'||url.origin!==self.location.origin||!url.href.startsWith(self.registration.scope))return;
-  event.respondWith((async()=>{
-    const cache=await caches.open(CACHE);
-    // Online scripts must respect version changes; the previous ignoreSearch
-    // cache-first rule silently served v2 instead of the QR-capable v3 client.
-    if(request.mode==='navigate'||url.pathname.endsWith('.js')){
-      if(request.mode!=='navigate'){
-        const hit=await cache.match(request);if(hit&&url.search)return hit;
-      }
-      const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),4000);
-      try{
-        if(!self.navigator.onLine)throw Error('offline');
-        const response=await fetch(request,{signal:abort.signal,cache:'no-cache'});
-        if(response.ok)return response;
-      }catch{}finally{clearTimeout(timer);}
-      return await cache.match(request,{ignoreSearch:true})||(request.mode==='navigate'?cache.match('./index.html'):Response.error());
-    }
-    return await cache.match(request,{ignoreSearch:true})||fetch(request);
+const BUILD = '188e4ed11013';
+const CACHE = PREFIX + BUILD;
+const ASSETS = ['./', './index.html', './tierwelt.html', './Biologie_Klasse5_Illustrationen.html', './vendor/jsQR-1.4.0.js', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png', './pwa.js?v=188e4ed11013', './learning-sync-device.js?v=188e4ed11013', './learning-assessments.js?v=188e4ed11013', './bioquest/app.css?v=188e4ed11013', './bioquest/atlas.css?v=188e4ed11013', './bioquest/diagrams.js?v=188e4ed11013', './bioquest/engine.js?v=188e4ed11013', './bioquest/photo-atlas.js?v=188e4ed11013', './bioquest/skeletons.js?v=188e4ed11013', './content/curriculum.json?v=188e4ed11013', './content/glossar.json?v=188e4ed11013', './content/sources.json?v=188e4ed11013', './content/atlas-photos.json?v=188e4ed11013', './content/modules/skelett.json?v=188e4ed11013', './img/atlas/hund.jpg?v=188e4ed11013', './img/atlas/katze.jpg?v=188e4ed11013', './img/atlas/mensch.jpg?v=188e4ed11013', './img/atlas/pferd.jpg?v=188e4ed11013'];
+self.addEventListener('install', event => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE);
+    await cache.addAll(ASSETS.map(url => new Request(url, {cache: 'reload'})));
+    // Activate at once: an open page keeps the files it already loaded; the next start uses this release.
+    await self.skipWaiting();
   })());
+});
+self.addEventListener('activate', event => {
+  event.waitUntil((async () => {
+    for (const name of await caches.keys()) {
+      if (name.startsWith(PREFIX) && name !== CACHE) await caches.delete(name);
+    }
+    await self.clients.claim();
+  })());
+});
+self.addEventListener('fetch', event => {
+  const request = event.request;
+  const url = new URL(request.url);
+  if (request.method !== 'GET' || url.origin !== self.location.origin || !url.href.startsWith(self.registration.scope)) return;
+  if (request.mode === 'navigate') {
+    // Pages: network first (newest release), offline from this release's cache.
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      // Revalidate the start page even while Chrome's HTTP cache is fresh.
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 5000);
+      try {
+        if (self.navigator.onLine !== false) {
+          const response = await fetch(request, {cache: 'no-cache', signal: controller.signal});
+          if (response.ok) return response;
+        }
+      } catch (_) {} finally { clearTimeout(timer); }
+      return await cache.match(request, {ignoreSearch: true}) || await cache.match('./index.html');
+    })());
+  } else {
+    // Files: exact URL incl. "?v=<build>"; anything else comes from the network.
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      return await cache.match(request) || fetch(request);
+    })());
+  }
 });

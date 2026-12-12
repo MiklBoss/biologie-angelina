@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Biologie Lerntrainer · Klasse 5",
-  "short_name": "Biologie",
-  "description": "Hund und Katze entdecken, üben und Wissen testen.",
+  "name": "BioQuest – Entdecke das Leben",
+  "short_name": "BioQuest",
+  "description": "Biologie Klasse 5: Skelett-Atlas, Lektionen, Testvorbereitung und Wiederholung.",
   "lang": "de",
   "start_url": "./",
   "scope": "./",

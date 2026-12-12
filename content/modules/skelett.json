@@ -1,0 +1,461 @@
+{
+  "id": "skelett",
+  "version": "skelett-2026-12-11-v1",
+  "title": "Knochen, Skelett und Bewegung",
+  "territory": "skelett-labor",
+  "topic": "bio.skelett",
+  "school": "confirmed",
+  "schoolNote": "Bestätigt: In der letzten Klassenarbeit (Klasse 5, Thema Haustiere) wurden Knochen der Tiere abgefragt. KLP RS NRW: Inhaltsfeld 2 'Skelett und Bewegungssystem beschreiben', Inhaltsfeld 1 'Wirbeltiere vergleichen'.",
+  "klp": ["IF1: Wirbeltiere vergleichen", "IF2: Skelett und Bewegungssystem beschreiben", "IF2: Gegenspielerprinzip und Hebelwirkung", "IF2: Fehlbelastungen des Skeletts"],
+  "goals": {
+    "skelett.g01": "Die vier Aufgaben des Skeletts nennen und mit Beispielen erklären.",
+    "skelett.g02": "Den Bau eines Röhrenknochens beschreiben.",
+    "skelett.g03": "Hirnschädel, Gesichtsschädel und Unterkiefer unterscheiden.",
+    "skelett.g04": "Schädel von Mensch, Hund, Katze und Pferd vergleichen.",
+    "skelett.g05": "Die Abschnitte der Wirbelsäule nennen und ordnen.",
+    "skelett.g06": "Die Zahl der Halswirbel bei Säugetieren kennen und Wirbelzahlen vergleichen.",
+    "skelett.g07": "Erklären, wie die Wirbelsäule Stöße abfedert.",
+    "skelett.g08": "Bau und Aufgabe des Brustkorbs beschreiben.",
+    "skelett.g09": "Schulterblatt und Schlüsselbein zuordnen und vergleichen.",
+    "skelett.g10": "Die Aufgabe des Beckens erklären.",
+    "skelett.g11": "Die Knochen von Arm und Vorderbein in der richtigen Reihenfolge nennen.",
+    "skelett.g12": "Elle und Speiche unterscheiden.",
+    "skelett.g13": "Die Knochen von Bein und Hinterbein in der richtigen Reihenfolge nennen.",
+    "skelett.g14": "Schienbein und Wadenbein unterscheiden.",
+    "skelett.g15": "Ferse und Knie am Hinterbein eines Tieres richtig erkennen.",
+    "skelett.g16": "Den Bau eines Gelenks beschreiben.",
+    "skelett.g17": "Gelenktypen mit Beispielen zuordnen.",
+    "skelett.g18": "Das Gegenspielerprinzip von Beuger und Strecker erklären.",
+    "skelett.g19": "Sehnen und Bänder unterscheiden.",
+    "skelett.g20": "Begründen, wie man Haltungsschäden vorbeugt.",
+    "skelett.g21": "Sohlengänger, Zehengänger und Zehenspitzengänger unterscheiden und Tiere zuordnen.",
+    "skelett.g22": "Den Zusammenhang zwischen Fußhaltung und Fortbewegung erklären.",
+    "skelett.g23": "Den gemeinsamen Bauplan der Säugetierskelette beschreiben.",
+    "skelett.g24": "Das Skelett des Menschen mit dem eines Vierbeiners vergleichen.",
+    "skelett.g25": "Am Beispiel von Pferd, Hund und Katze erklären, wie Körperbau und Fortbewegung zusammenhängen."
+  },
+  "lessons": [
+    {
+      "id": "skelett.l01", "lessonId": "skelett:l01", "stableId": "bio.skelett.lesson-01", "minutes": 12,
+      "title": "Wozu brauchen wir ein Skelett?", "goals": ["skelett.g01", "skelett.g02"],
+      "entdecken": { "text": "Stell dir vor, du hättest keine Knochen. Du würdest zusammensacken wie ein Kuscheltier ohne Füllung. Eine Qualle braucht kein Skelett, denn das Wasser trägt sie. Ein Hund an Land kann ohne Skelett nicht einmal stehen.", "question": "Welche Aufgaben übernimmt das Skelett außer dem Stützen noch?" },
+      "lernen": [
+        { "h": "Die vier Aufgaben des Skeletts", "p": "Das Skelett ist das Knochengerüst des Körpers. Es hat vier wichtige Aufgaben. 1. Stützen: Die Knochen geben dem Körper seine Form und tragen sein Gewicht. 2. Schützen: Knochen umgeben empfindliche Organe. Der Schädel schützt das Gehirn, der Brustkorb schützt Herz und Lunge, die Wirbelsäule schützt das Rückenmark. 3. Bewegen: Muskeln sind an Knochen befestigt. Wenn sich ein Muskel zusammenzieht, bewegt er die Knochen in den Gelenken. 4. Blutbildung: Im roten Knochenmark entstehen jeden Tag Millionen neuer Blutzellen." },
+        { "h": "Mensch und Tier", "p": "Ein erwachsener Mensch hat etwas über 200 Knochen. Säugetiere wie Hund, Katze und Pferd haben fast dieselben Knochen wie wir. Alle diese Tiere besitzen eine Wirbelsäule. Deshalb nennt man sie Wirbeltiere. Tiere ohne Wirbelsäule, zum Beispiel Insekten oder Regenwürmer, heißen wirbellose Tiere." },
+        { "h": "So ist ein Röhrenknochen gebaut", "p": "Lange Knochen wie der Oberschenkelknochen heißen Röhrenknochen. Außen liegt die Knochenhaut. Sie enthält Blutgefäße und Nerven und hilft, wenn ein Knochen nach einem Bruch wieder zusammenwächst. Darunter liegt fester, harter Knochen. An den Enden ist der Knochen innen wie ein Schwamm aus feinen Knochenbälkchen gebaut. So ist er stabil und trotzdem leicht. In der Mitte liegt die Markhöhle mit dem Knochenmark. Die Gelenkenden sind mit glattem Knorpel überzogen." },
+        { "h": "Hart und trotzdem elastisch", "p": "Knochen bestehen aus Mineralstoffen wie Kalk und aus einem elastischen Eiweißstoff. Der Kalk macht den Knochen hart. Der elastische Stoff sorgt dafür, dass er nicht sofort zerbricht. Für gesunde Knochen braucht der Körper Calcium, zum Beispiel aus Milchprodukten, Vitamin D aus Sonnenlicht und viel Bewegung." }
+      ],
+      "anschauen": { "atlas": "mensch", "highlight": ["schaedel", "rippen", "oberschenkel"], "caption": "Gelb markiert: Schädel (Schutz für das Gehirn), Rippen (Schutz für Herz und Lunge) und Oberschenkelknochen (Stütze, längster Knochen des Menschen)." },
+      "ausprobieren": [
+        { "type": "match", "prompt": "Ordne jede Aufgabe des Skeletts einem Beispiel zu.", "pairs": [["Stützen", "Die Beinknochen tragen das Körpergewicht."], ["Schützen", "Der Schädel umgibt das Gehirn."], ["Bewegen", "Muskeln ziehen an den Knochen."], ["Blutbildung", "Im roten Knochenmark entstehen Blutzellen."]] }
+      ],
+      "pruefen": [
+        { "id": "skelett.l01.q1", "goal": "skelett.g01", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Welches Organ wird vom Brustkorb geschützt?", "a": ["Herz und Lunge", "Das Gehirn", "Der Magen allein"] },
+          { "q": "Der Brustkorb ist wie ein Käfig aus Knochen. Was liegt darin geschützt?", "a": ["Herz und Lunge", "Das Rückenmark", "Die Nieren allein"] }],
+          "ex": "Rippen, Brustbein und Brustwirbel bilden den Brustkorb. Er schützt Herz und Lunge." },
+        { "id": "skelett.l01.q2", "goal": "skelett.g01", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Wo entstehen neue Blutzellen?", "a": ["Im roten Knochenmark", "In der Knochenhaut", "Im Gelenkknorpel"] },
+          { "q": "Welche Aufgabe hat das rote Knochenmark?", "a": ["Es bildet Blutzellen.", "Es bewegt die Knochen.", "Es macht den Knochen hart."] }],
+          "ex": "Im roten Knochenmark werden ständig neue Blutzellen gebildet." },
+        { "id": "skelett.l01.q3", "goal": "skelett.g01", "op": "Erkläre", "type": "mc", "v": [
+          { "q": "Warum bewegt sich ein Knochen, wenn sich ein Muskel zusammenzieht?", "a": ["Der Muskel ist am Knochen befestigt und zieht an ihm.", "Der Knochen zieht sich selbst zusammen.", "Das Knochenmark drückt den Knochen weg."] },
+          { "q": "Wie arbeiten Muskeln und Knochen bei einer Bewegung zusammen?", "a": ["Muskeln ziehen an den Knochen, die Knochen bewegen sich in den Gelenken.", "Knochen ziehen an den Muskeln.", "Knochen biegen sich bei jeder Bewegung."] }],
+          "ex": "Knochen bewegen sich nicht selbst. Muskeln ziehen an ihnen; die Gelenke machen die Bewegung möglich." },
+        { "id": "skelett.l01.q4", "goal": "skelett.g02", "op": "Beschreibe", "type": "mc", "v": [
+          { "q": "Was liegt ganz außen an einem Röhrenknochen?", "a": ["Die Knochenhaut", "Das Knochenmark", "Die Markhöhle"] },
+          { "q": "Welche Schicht hilft, dass ein gebrochener Knochen wieder zusammenwächst?", "a": ["Die Knochenhaut", "Der Gelenkknorpel", "Die Markhöhle"] }],
+          "ex": "Die Knochenhaut umhüllt den Knochen. Sie enthält Blutgefäße und Nerven und ist wichtig für die Heilung." },
+        { "id": "skelett.l01.q5", "goal": "skelett.g02", "op": "Begründe", "type": "mc", "v": [
+          { "q": "Warum sind die Enden eines Röhrenknochens innen schwammartig gebaut?", "a": ["So ist der Knochen stabil und trotzdem leicht.", "Damit dort Luft gespeichert wird.", "Damit der Knochen weich bleibt."] },
+          { "q": "Welchen Vorteil haben die feinen Knochenbälkchen im Inneren?", "a": ["Sie machen den Knochen leicht, aber stabil.", "Sie bilden die Gelenkschmiere.", "Sie bewegen den Knochen."] }],
+          "ex": "Die Bälkchen sind wie ein Fachwerk angeordnet: wenig Material, große Festigkeit." }
+      ],
+      "merken": { "summary": ["Das Skelett stützt, schützt, ermöglicht Bewegung und bildet im roten Knochenmark Blutzellen.", "Ein Röhrenknochen: Knochenhaut, harter Knochen, schwammartige Enden, Markhöhle mit Knochenmark, Gelenkknorpel an den Enden.", "Kalk macht Knochen hart, ein Eiweißstoff macht sie elastisch."],
+        "terms": ["Skelett", "Knochen", "Knochenmark", "Knochenhaut", "Wirbeltier"] }
+    },
+    {
+      "id": "skelett.l02", "lessonId": "skelett:l02", "stableId": "bio.skelett.lesson-02", "minutes": 10,
+      "title": "Der Schädel", "goals": ["skelett.g03", "skelett.g04"],
+      "entdecken": { "text": "In einem Museum liegen drei Schädel ohne Schild: einer mit großem runden Hirnschädel, einer mit langen spitzen Eckzähnen und einer mit sehr langem Gesicht und breiten Backenzähnen.", "question": "Kann man am Schädel erkennen, zu welchem Tier er gehört?" },
+      "lernen": [
+        { "h": "Hirnschädel und Gesichtsschädel", "p": "Der Schädel besteht aus vielen Knochen, die fest miteinander verwachsen sind. Man unterscheidet zwei Teile. Der Hirnschädel bildet eine feste Kapsel um das Gehirn. Der Gesichtsschädel trägt die Augenhöhlen, die Nasenhöhle und den Oberkiefer mit den oberen Zähnen." },
+        { "h": "Der Unterkiefer", "p": "Der Unterkiefer ist der einzige Knochen des Schädels, der beweglich ist. Er ist über ein Kiefergelenk mit dem Schädel verbunden. Nur deshalb können Mensch und Tier kauen und beißen." },
+        { "h": "Schädel im Vergleich", "p": "Beim Menschen ist der Hirnschädel sehr groß und rund, das Gesicht ist flach. Hund und Katze haben einen kleineren Hirnschädel und eine Schnauze. Die Katze hat eine kurze Schnauze und sehr große Augenhöhlen; sie jagt oft in der Dämmerung. Der Hund hat eine längere Schnauze mit viel Platz für die Riechschleimhaut. Das Pferd hat einen sehr langen Gesichtsschädel. Darin sitzen große Backenzähne, mit denen es Gras zermahlt." },
+        { "h": "Zähne verraten die Nahrung", "p": "Hund und Katze sind Fleischfresser. Sie haben lange Fangzähne zum Festhalten und Reißzähne, die Fleisch wie eine Schere schneiden. Das Pferd ist ein Pflanzenfresser. Es rupft Gras mit den Schneidezähnen ab und zermahlt es mit breiten Backenzähnen. Ein Hund hat normalerweise 42 bleibende Zähne, eine Katze 30." }
+      ],
+      "anschauen": { "atlas": "hund", "compare": ["katze", "pferd"], "highlight": ["schaedel", "unterkiefer"], "caption": "Schädel und Unterkiefer bei Hund, Katze und Pferd. Achte auf die Länge der Schnauze." },
+      "ausprobieren": [
+        { "type": "tapbone", "atlas": "pferd", "prompt": "Tippe beim Pferd auf den Knochen, der sich beim Kauen bewegt.", "bones": ["unterkiefer"] },
+        { "type": "tapbone", "atlas": "katze", "prompt": "Tippe bei der Katze auf den Schädel.", "bones": ["schaedel"] }
+      ],
+      "pruefen": [
+        { "id": "skelett.l02.q1", "goal": "skelett.g03", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Welcher Knochen des Schädels ist beweglich?", "a": ["Der Unterkiefer", "Der Hirnschädel", "Der Oberkiefer"] },
+          { "q": "Ohne welchen beweglichen Knochen könnte ein Tier nicht kauen?", "a": ["Ohne den Unterkiefer", "Ohne das Schulterblatt", "Ohne den Hirnschädel"] }],
+          "ex": "Alle anderen Schädelknochen sind fest verwachsen. Nur der Unterkiefer bewegt sich im Kiefergelenk." },
+        { "id": "skelett.l02.q2", "goal": "skelett.g03", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Welcher Teil des Schädels umgibt das Gehirn?", "a": ["Der Hirnschädel", "Der Gesichtsschädel", "Der Unterkiefer"] },
+          { "q": "Wie heißt die Knochenkapsel, die das Gehirn schützt?", "a": ["Hirnschädel", "Brustkorb", "Becken"] }],
+          "ex": "Der Hirnschädel bildet eine feste Kapsel um das Gehirn." },
+        { "id": "skelett.l02.q3", "goal": "skelett.g04", "op": "Vergleiche", "type": "mc", "v": [
+          { "q": "Wer hat im Verhältnis zum Gesicht den größten Hirnschädel?", "a": ["Der Mensch", "Das Pferd", "Der Hund"] },
+          { "q": "Welcher Schädel hat ein flaches Gesicht und einen großen runden Hirnschädel?", "a": ["Der Schädel des Menschen", "Der Schädel des Pferdes", "Der Schädel des Hundes"] }],
+          "ex": "Beim Menschen ist der Hirnschädel groß, das Gesicht flach. Tiere haben eine Schnauze." },
+        { "id": "skelett.l02.q4", "goal": "skelett.g04", "op": "Begründe", "type": "mc", "v": [
+          { "q": "Ein Schädel hat einen sehr langen Gesichtsschädel und breite Backenzähne. Von welchem Tier stammt er?", "a": ["Vom Pferd", "Von der Katze", "Vom Hund"] },
+          { "q": "Breite Backenzähne zum Zermahlen zeigen …", "a": ["… einen Pflanzenfresser wie das Pferd.", "… einen Fleischfresser wie die Katze.", "… dass das Tier keine Zähne braucht."] }],
+          "ex": "Das Pferd zermahlt Gras mit breiten Backenzähnen; dafür braucht es einen langen Gesichtsschädel." },
+        { "id": "skelett.l02.q5", "goal": "skelett.g04", "op": "Ordne zu", "type": "mc", "v": [
+          { "q": "Ein Schädel hat lange spitze Fangzähne und Reißzähne. Welche Nahrung frisst das Tier?", "a": ["Fleisch", "Gras", "Nur Körner"] },
+          { "q": "Welche Zähne verraten einen Fleischfresser?", "a": ["Fangzähne und Reißzähne", "Nur breite Mahlzähne", "Gar keine Zähne"] }],
+          "ex": "Fangzähne halten Beute fest, Reißzähne schneiden Fleisch – typisch für Hund und Katze." }
+      ],
+      "merken": { "summary": ["Hirnschädel schützt das Gehirn; Gesichtsschädel trägt Augenhöhlen, Nase und Oberkiefer.", "Der Unterkiefer ist der einzige bewegliche Schädelknochen.", "Mensch: großer Hirnschädel. Pferd: langer Gesichtsschädel für große Backenzähne. Hund und Katze: Fang- und Reißzähne."],
+        "terms": ["Schädel", "Hirnschädel", "Gesichtsschädel", "Unterkiefer"] }
+    },
+    {
+      "id": "skelett.l03", "lessonId": "skelett:l03", "stableId": "bio.skelett.lesson-03", "minutes": 13,
+      "title": "Die Wirbelsäule", "goals": ["skelett.g05", "skelett.g06", "skelett.g07"],
+      "entdecken": { "text": "Eine Giraffe hat einen fast zwei Meter langen Hals. Eine Maus hat fast gar keinen Hals.", "question": "Hat die Giraffe mehr Halswirbel als die Maus?" },
+      "lernen": [
+        { "h": "Wirbel für Wirbel", "p": "Die Wirbelsäule ist die Achse des Körpers. Sie besteht aus vielen einzelnen Knochen, den Wirbeln. Jeder Wirbel hat ein Loch. Alle Löcher zusammen bilden einen Kanal, in dem das Rückenmark geschützt liegt. Weil die Wirbelsäule aus vielen Wirbeln besteht, ist sie beweglich." },
+        { "h": "Die Abschnitte vom Kopf zum Schwanz", "p": "Die Wirbelsäule hat fünf Abschnitte. Vom Kopf aus: Halswirbel, Brustwirbel, Lendenwirbel, Kreuzbein und Schwanzwirbel. An den Brustwirbeln sitzen die Rippen. Die Lendenwirbel sind besonders kräftig, weil sie viel Gewicht tragen. Im Kreuzbein sind mehrere Wirbel fest miteinander verwachsen; hier ist das Becken befestigt. Beim Menschen sind die Schwanzwirbel zu einem kleinen Steißbein zurückgebildet." },
+        { "h": "Sieben Halswirbel", "p": "Fast alle Säugetiere haben genau sieben Halswirbel – der Mensch, die Maus, das Pferd und auch die Giraffe. Bei der Giraffe ist jeder einzelne Halswirbel sehr lang. Bei Brust- und Lendenwirbeln gibt es Unterschiede: Der Mensch hat 12 Brustwirbel und 5 Lendenwirbel, Hund und Katze haben 13 Brustwirbel und 7 Lendenwirbel, das Pferd hat 18 Brustwirbel und meist 6 Lendenwirbel. Die Zahl der Rippenpaare entspricht der Zahl der Brustwirbel." },
+        { "h": "Stoßdämpfer", "p": "Zwischen den Wirbeln liegen Bandscheiben aus Knorpel. Sie wirken wie Stoßdämpfer. Beim Menschen ist die Wirbelsäule außerdem wie ein doppeltes S gebogen. Beim Laufen und Springen federt sie dadurch Stöße ab, damit der Kopf nicht erschüttert wird. Bei Vierbeinern ist die Wirbelsäule wie eine Brücke zwischen Vorder- und Hinterbeinen gespannt; der Bauch hängt an ihr." }
+      ],
+      "anschauen": { "atlas": "hund", "compare": ["mensch"], "highlight": ["halswirbel", "brustwirbel", "lendenwirbel", "kreuzbein", "schwanzwirbel"], "caption": "Die Wirbelsäule des Hundes. Tippe im Atlas auf die einzelnen Abschnitte." },
+      "ausprobieren": [
+        { "type": "order", "prompt": "Bringe die Abschnitte der Wirbelsäule in die richtige Reihenfolge – vom Kopf zum Schwanz.", "items": ["Halswirbel", "Brustwirbel", "Lendenwirbel", "Kreuzbein", "Schwanzwirbel"] },
+        { "type": "tapbone", "atlas": "hund", "prompt": "Tippe beim Hund nacheinander auf diese Abschnitte.", "bones": ["halswirbel", "lendenwirbel", "kreuzbein", "brustwirbel"] }
+      ],
+      "pruefen": [
+        { "id": "skelett.l03.q1", "goal": "skelett.g05", "op": "Ordne zu", "type": "mc", "v": [
+          { "q": "Welcher Abschnitt der Wirbelsäule folgt direkt auf die Brustwirbel?", "a": ["Die Lendenwirbel", "Die Halswirbel", "Die Schwanzwirbel"] },
+          { "q": "Welche Wirbel liegen zwischen Brustwirbeln und Kreuzbein?", "a": ["Die Lendenwirbel", "Die Halswirbel", "Die Schwanzwirbel"] }],
+          "ex": "Reihenfolge: Halswirbel, Brustwirbel, Lendenwirbel, Kreuzbein, Schwanzwirbel." },
+        { "id": "skelett.l03.q2", "goal": "skelett.g06", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Wie viele Halswirbel hat eine Giraffe?", "a": ["7", "25", "12"] },
+          { "q": "Wie viele Halswirbel haben fast alle Säugetiere?", "a": ["7", "5", "13"] }],
+          "ex": "Fast alle Säugetiere haben sieben Halswirbel. Bei der Giraffe ist jeder Wirbel sehr lang." },
+        { "id": "skelett.l03.q3", "goal": "skelett.g05", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Woran sind die Rippen befestigt?", "a": ["An den Brustwirbeln", "An den Lendenwirbeln", "Am Kreuzbein"] },
+          { "q": "Welche Wirbel tragen die Rippen?", "a": ["Die Brustwirbel", "Die Halswirbel", "Die Schwanzwirbel"] }],
+          "ex": "Die Rippen sind gelenkig mit den Brustwirbeln verbunden." },
+        { "id": "skelett.l03.q4", "goal": "skelett.g07", "op": "Erkläre", "type": "mc", "v": [
+          { "q": "Was liegt zwischen zwei Wirbeln und dämpft Stöße?", "a": ["Eine Bandscheibe", "Eine Sehne", "Eine Rippe"] },
+          { "q": "Welche Teile der Wirbelsäule wirken wie Stoßdämpfer?", "a": ["Die Bandscheiben", "Die Wirbellöcher", "Die Rippen"] }],
+          "ex": "Bandscheiben aus Knorpel liegen zwischen den Wirbeln und federn Stöße ab." },
+        { "id": "skelett.l03.q5", "goal": "skelett.g06", "op": "Vergleiche", "type": "mc", "v": [
+          { "q": "Wie viele Brustwirbel hat der Hund?", "a": ["13", "7", "18"] },
+          { "q": "Der Mensch hat 12 Brustwirbel. Wie viele hat die Katze?", "a": ["13", "12", "5"] }],
+          "ex": "Hund und Katze: 13 Brustwirbel und 13 Rippenpaare. Mensch: 12. Pferd: 18." }
+      ],
+      "merken": { "summary": ["Wirbelsäule: Halswirbel – Brustwirbel – Lendenwirbel – Kreuzbein – Schwanzwirbel (beim Menschen Steißbein).", "Im Wirbelkanal liegt das Rückenmark geschützt.", "Fast alle Säugetiere haben 7 Halswirbel.", "Bandscheiben und die Doppel-S-Form des Menschen federn Stöße ab."],
+        "terms": ["Wirbelsäule", "Wirbel", "Halswirbel", "Brustwirbel", "Lendenwirbel", "Kreuzbein", "Schwanzwirbel", "Steißbein", "Bandscheibe", "Rückenmark"] }
+    },
+    {
+      "id": "skelett.l04", "lessonId": "skelett:l04", "stableId": "bio.skelett.lesson-04", "minutes": 12,
+      "title": "Brustkorb, Schulterblatt und Becken", "goals": ["skelett.g08", "skelett.g09", "skelett.g10"],
+      "entdecken": { "text": "Eine Katze kann durch einen Spalt schlüpfen, der kaum breiter ist als ihr Kopf. Ein Mensch könnte das nie.", "question": "Was ist an den Schultern der Katze anders als an deinen?" },
+      "lernen": [
+        { "h": "Der Brustkorb", "p": "Der Brustkorb besteht aus den Rippen, den Brustwirbeln und dem Brustbein. Die Rippen sind hinten mit den Brustwirbeln verbunden. Die meisten Rippen sind vorne über Knorpel mit dem Brustbein verbunden; die letzten Rippen enden frei. Der Brustkorb schützt Herz und Lunge wie ein Käfig. Weil die Rippen beweglich sind, kann sich der Brustkorb beim Atmen heben und senken." },
+        { "h": "Der Schultergürtel", "p": "Das Schulterblatt ist ein flacher, dreieckiger Knochen. Es liegt seitlich am Brustkorb und trägt das Schultergelenk. Beim Menschen verbindet das Schlüsselbein das Schulterblatt mit dem Brustbein. Bei Hund und Pferd fehlt ein richtiges Schlüsselbein; die Vorderbeine sind nur über Muskeln mit dem Rumpf verbunden. Bei der Katze ist das Schlüsselbein sehr klein und liegt frei in den Muskeln. Deshalb sind ihre Schultern so beweglich und schmal." },
+        { "h": "Das Becken", "p": "Das Becken ist ein kräftiger Knochenring. Es ist fest mit dem Kreuzbein der Wirbelsäule verbunden. In zwei Pfannen des Beckens sitzen die Köpfe der Oberschenkelknochen (Hüftgelenk). So überträgt das Becken die Kraft der Hinterbeine auf die Wirbelsäule. Beim Menschen ist das Becken breit wie eine Schüssel, denn es trägt beim aufrechten Gang die Eingeweide von unten." },
+        { "h": "Vorderbeine und Hinterbeine", "p": "Die Vorderbeine hängen am Schultergürtel, die Hinterbeine am Beckengürtel. Beim Hund tragen die Vorderbeine etwa 60 Prozent des Körpergewichts. Die Hinterbeine geben beim Laufen und Springen den kräftigen Schub." }
+      ],
+      "anschauen": { "atlas": "katze", "compare": ["mensch"], "highlight": ["rippen", "brustbein", "schulterblatt", "schluesselbein", "becken"], "caption": "Rippen, Brustbein, Schulterblatt, Schlüsselbein und Becken. Vergleiche Katze und Mensch: Wo ist das Schlüsselbein?" },
+      "ausprobieren": [
+        { "type": "tapbone", "atlas": "katze", "prompt": "Tippe bei der Katze nacheinander auf diese Knochen.", "bones": ["schulterblatt", "becken", "brustbein", "rippen"] },
+        { "type": "label", "atlas": "mensch", "prompt": "Beschrifte die markierten Knochen. Wähle für jede Nummer den richtigen Namen.", "bones": ["schluesselbein", "brustbein", "rippen", "becken"] }
+      ],
+      "pruefen": [
+        { "id": "skelett.l04.q1", "goal": "skelett.g08", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Aus welchen Knochen besteht der Brustkorb?", "a": ["Rippen, Brustwirbel und Brustbein", "Becken, Kreuzbein und Rippen", "Schulterblatt und Schlüsselbein"] },
+          { "q": "Welche drei Teile bilden zusammen den Brustkorb?", "a": ["Rippen, Brustbein, Brustwirbel", "Schädel, Unterkiefer, Halswirbel", "Becken, Oberschenkel, Kreuzbein"] }],
+          "ex": "Der Brustkorb: Rippen + Brustbein vorne + Brustwirbel hinten." },
+        { "id": "skelett.l04.q2", "goal": "skelett.g09", "op": "Beschreibe", "type": "mc", "v": [
+          { "q": "Was ist das Schulterblatt?", "a": ["Ein flacher Knochen, der das Schultergelenk trägt", "Ein Wirbel im Hals", "Ein Teil des Beckens"] },
+          { "q": "Wo liegt das Schulterblatt?", "a": ["Seitlich am Brustkorb, oberhalb des Oberarms", "Zwischen den Lendenwirbeln", "Am Ende des Schwanzes"] }],
+          "ex": "Das Schulterblatt liegt seitlich am Brustkorb und bildet mit dem Oberarmknochen das Schultergelenk." },
+        { "id": "skelett.l04.q3", "goal": "skelett.g09", "op": "Vergleiche", "type": "mc", "v": [
+          { "q": "Welches Tier hat kein richtiges Schlüsselbein?", "a": ["Das Pferd", "Der Mensch", "Keins – alle haben eins"] },
+          { "q": "Warum kann eine Katze durch sehr schmale Spalten schlüpfen?", "a": ["Ihr Schlüsselbein ist sehr klein und liegt frei in den Muskeln.", "Sie hat keine Rippen.", "Ihre Wirbelsäule ist aus Knorpel."] }],
+          "ex": "Pferd und Hund fehlt ein richtiges Schlüsselbein. Bei der Katze ist es winzig und frei beweglich." },
+        { "id": "skelett.l04.q4", "goal": "skelett.g10", "op": "Erkläre", "type": "mc", "v": [
+          { "q": "Mit welchem Teil der Wirbelsäule ist das Becken fest verbunden?", "a": ["Mit dem Kreuzbein", "Mit den Halswirbeln", "Mit dem Brustbein"] },
+          { "q": "Das Becken überträgt die Kraft der Hinterbeine auf …", "a": ["… die Wirbelsäule (Kreuzbein).", "… den Schädel.", "… das Schulterblatt."] }],
+          "ex": "Das Becken ist mit dem Kreuzbein verwachsen und leitet die Kraft der Hinterbeine in die Wirbelsäule." },
+        { "id": "skelett.l04.q5", "goal": "skelett.g10", "op": "Begründe", "type": "mc", "v": [
+          { "q": "Warum ist das Becken des Menschen breit wie eine Schüssel?", "a": ["Es trägt beim aufrechten Gang die Eingeweide von unten.", "Damit der Mensch schneller laufen kann.", "Weil der Mensch keinen Brustkorb hat."] },
+          { "q": "Welche besondere Aufgabe hat das schüsselförmige Becken des Menschen?", "a": ["Es stützt die Bauchorgane beim aufrechten Gang.", "Es schützt das Gehirn.", "Es bildet die Rippen."] }],
+          "ex": "Beim aufrechten Gang liegen die Bauchorgane auf dem Becken – deshalb ist es breit und schüsselförmig." }
+      ],
+      "merken": { "summary": ["Brustkorb = Rippen + Brustwirbel + Brustbein; schützt Herz und Lunge.", "Schulterblatt trägt das Schultergelenk. Schlüsselbein: Mensch ja, Katze winzig, Hund und Pferd kein richtiges.", "Becken ist fest mit dem Kreuzbein verbunden; trägt die Hüftgelenke."],
+        "terms": ["Rippe", "Brustkorb", "Brustbein", "Schulterblatt", "Schlüsselbein", "Becken"] }
+    },
+    {
+      "id": "skelett.l05", "lessonId": "skelett:l05", "stableId": "bio.skelett.lesson-05", "minutes": 13,
+      "title": "Arm und Vorderbein", "goals": ["skelett.g11", "skelett.g12"],
+      "entdecken": { "text": "Halte deinen Unterarm vor dich und drehe die Hand so, dass die Handfläche einmal nach oben und einmal nach unten zeigt.", "question": "Welche Knochen machen diese Drehung möglich?" },
+      "lernen": [
+        { "h": "Von der Schulter bis zu den Fingern", "p": "Der Arm des Menschen und das Vorderbein von Hund, Katze und Pferd bestehen aus denselben Knochen. Von oben nach unten: Oberarmknochen, dann zwei Unterarmknochen – Elle und Speiche –, dann die Handwurzelknochen, die Mittelhandknochen und die Fingerknochen." },
+        { "h": "Elle und Speiche", "p": "Im Unterarm liegen zwei Knochen nebeneinander. Die Speiche liegt auf der Seite des Daumens. Die Elle liegt auf der Seite des kleinen Fingers. Sie bildet hinten am Ellenbogen den Ellenbogenhöcker – das ist die harte Spitze, die du an deinem Ellenbogen fühlen kannst. Beim Drehen der Hand dreht sich die Speiche um die Elle." },
+        { "h": "Die Hand", "p": "Die Hand des Menschen besteht aus 27 Knochen: 8 Handwurzelknochen, 5 Mittelhandknochen und 14 Fingerknochen. Der Daumen hat zwei Fingerglieder, die anderen Finger haben drei. Weil der Daumen den anderen Fingern gegenübergestellt werden kann, können wir greifen." },
+        { "h": "Das Vorderbein der Tiere", "p": "Hund und Katze laufen auf den Fingerknochen; ihre Mittelhand steht steil. Der kleine Zeh innen am Vorderbein des Hundes heißt Wolfskralle oder Daumenkralle – er berührt den Boden nicht. Beim Pferd ist die Speiche kräftig und die Elle ist zurückgebildet und mit ihr verwachsen. Das sogenannte Vorderknie des Pferdes entspricht unserer Handwurzel. Darunter folgt ein einziger langer Mittelhandknochen, das Röhrbein." }
+      ],
+      "anschauen": { "atlas": "mensch", "compare": ["hund", "pferd"], "highlight": ["oberarm", "elle", "speiche", "handwurzel", "mittelhand", "finger"], "caption": "Arm des Menschen und Vorderbein von Hund und Pferd: gleiche Knochen, andere Form." },
+      "ausprobieren": [
+        { "type": "assemble", "atlas": "hund", "prompt": "Baue das Vorderbein des Hundes zusammen: Tippe die Knochen in der richtigen Reihenfolge von der Schulter bis zur Pfote.", "bones": ["schulterblatt", "oberarm", "speiche", "handwurzel", "mittelhand", "finger"] },
+        { "type": "label", "atlas": "mensch", "prompt": "Beschrifte den Arm.", "bones": ["oberarm", "elle", "speiche", "mittelhand"] }
+      ],
+      "pruefen": [
+        { "id": "skelett.l05.q1", "goal": "skelett.g11", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Welcher Knochen liegt zwischen Schulter und Ellenbogen?", "a": ["Der Oberarmknochen", "Die Elle", "Das Schienbein"] },
+          { "q": "Wie heißt der Knochen des Oberarms?", "a": ["Oberarmknochen", "Oberschenkelknochen", "Schulterblatt"] }],
+          "ex": "Zwischen Schulter- und Ellenbogengelenk liegt der Oberarmknochen." },
+        { "id": "skelett.l05.q2", "goal": "skelett.g12", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Welche zwei Knochen bilden den Unterarm?", "a": ["Elle und Speiche", "Schienbein und Wadenbein", "Elle und Schienbein"] },
+          { "q": "Elle und Speiche gehören zum …", "a": ["… Unterarm.", "… Unterschenkel.", "… Brustkorb."] }],
+          "ex": "Unterarm: Elle und Speiche. Unterschenkel: Schienbein und Wadenbein." },
+        { "id": "skelett.l05.q3", "goal": "skelett.g12", "op": "Beschreibe", "type": "mc", "v": [
+          { "q": "Auf welcher Seite des Unterarms liegt die Speiche?", "a": ["Auf der Daumenseite", "Auf der Seite des kleinen Fingers", "Hinten am Ellenbogen"] },
+          { "q": "Welcher Unterarmknochen bildet die Spitze des Ellenbogens?", "a": ["Die Elle", "Die Speiche", "Der Oberarmknochen"] }],
+          "ex": "Speiche = Daumenseite. Elle = Kleinfingerseite, bildet den Ellenbogenhöcker." },
+        { "id": "skelett.l05.q4", "goal": "skelett.g11", "op": "Ordne zu", "type": "mc", "v": [
+          { "q": "Welche Knochen folgen beim Vorderbein direkt auf Elle und Speiche?", "a": ["Die Handwurzelknochen", "Die Fingerknochen", "Die Mittelfußknochen"] },
+          { "q": "Was liegt zwischen Unterarm und Mittelhand?", "a": ["Die Handwurzel", "Das Schulterblatt", "Die Kniescheibe"] }],
+          "ex": "Oberarm – Elle/Speiche – Handwurzel – Mittelhand – Finger." },
+        { "id": "skelett.l05.q5", "goal": "skelett.g11", "op": "Vergleiche", "type": "mc", "v": [
+          { "q": "Das 'Vorderknie' des Pferdes entspricht beim Menschen …", "a": ["… der Handwurzel.", "… dem Knie.", "… dem Ellenbogen."] },
+          { "q": "Welcher lange Knochen des Pferdes entspricht unserer Mittelhand?", "a": ["Das Röhrbein", "Das Schulterblatt", "Die Elle"] }],
+          "ex": "Pferd: Vorderknie = Handwurzel; darunter das Röhrbein (Mittelhandknochen)." }
+      ],
+      "merken": { "summary": ["Oberarmknochen – Elle und Speiche – Handwurzel – Mittelhand – Finger.", "Speiche: Daumenseite. Elle: Kleinfingerseite mit Ellenbogenhöcker.", "Mensch und Säugetiere haben im Vorderbein dieselben Knochen in anderer Form."],
+        "terms": ["Oberarmknochen", "Elle", "Speiche", "Handwurzelknochen", "Mittelhandknochen", "Fingerknochen", "Gliedmaßen"] }
+    },
+    {
+      "id": "skelett.l06", "lessonId": "skelett:l06", "stableId": "bio.skelett.lesson-06", "minutes": 14,
+      "title": "Bein und Hinterbein", "goals": ["skelett.g13", "skelett.g14", "skelett.g15"],
+      "entdecken": { "text": "Viele Menschen denken: 'Beim Hund knickt das Knie am Hinterbein nach hinten.' Schau dir das Bild genau an.", "question": "Ist das nach hinten zeigende Gelenk wirklich das Knie?" },
+      "lernen": [
+        { "h": "Von der Hüfte bis zu den Zehen", "p": "Das Bein des Menschen und das Hinterbein der Säugetiere sind gleich aufgebaut. Von oben nach unten: Oberschenkelknochen, Kniescheibe, zwei Unterschenkelknochen – Schienbein und Wadenbein –, dann die Fußwurzelknochen, die Mittelfußknochen und die Zehenknochen." },
+        { "h": "Oberschenkel und Knie", "p": "Der Oberschenkelknochen ist der längste und kräftigste Knochen des Menschen. Sein runder Kopf sitzt in der Pfanne des Beckens (Hüftgelenk). Unten bildet er mit dem Schienbein das Kniegelenk. Vorne vor dem Knie liegt die Kniescheibe, ein kleiner flacher Knochen in der Sehne des Oberschenkelmuskels." },
+        { "h": "Schienbein und Wadenbein", "p": "Im Unterschenkel liegen zwei Knochen. Das Schienbein ist dick und trägt das Gewicht; du kannst seine Kante vorne am Unterschenkel fühlen. Das Wadenbein ist dünn und liegt außen. Beim Pferd ist das Wadenbein stark zurückgebildet." },
+        { "h": "Das Fersen-Rätsel", "p": "Der Fuß beginnt mit den Fußwurzelknochen. Einer davon ist das Fersenbein. Bei Hund, Katze und Pferd steht die Ferse hoch über dem Boden. Das spitze Gelenk, das am Hinterbein nach hinten zeigt, ist also die Ferse mit dem Sprunggelenk – nicht das Knie! Das Knie liegt viel höher, dicht am Bauch. Darunter folgen beim Pferd ein langer Mittelfußknochen (Röhrbein) und die Zehenknochen im Huf." }
+      ],
+      "anschauen": { "atlas": "hund", "compare": ["mensch"], "highlight": ["oberschenkel", "kniescheibe", "schienbein", "wadenbein", "fusswurzel", "mittelfuss", "zehen"], "caption": "Hinterbein des Hundes: Das Knie liegt am Bauch, die Ferse hoch über dem Boden." },
+      "ausprobieren": [
+        { "type": "tapbone", "atlas": "hund", "prompt": "Tippe beim Hund auf den Knochen mit der Ferse (Fußwurzel) und dann auf die Kniescheibe.", "bones": ["fusswurzel", "kniescheibe"] },
+        { "type": "assemble", "atlas": "pferd", "prompt": "Baue das Hinterbein des Pferdes von der Hüfte bis zum Huf.", "bones": ["becken", "oberschenkel", "schienbein", "fusswurzel", "mittelfuss", "zehen"] }
+      ],
+      "pruefen": [
+        { "id": "skelett.l06.q1", "goal": "skelett.g13", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Welcher ist der längste Knochen des Menschen?", "a": ["Der Oberschenkelknochen", "Das Schienbein", "Der Oberarmknochen"] },
+          { "q": "Welcher Knochen sitzt mit seinem runden Kopf im Becken?", "a": ["Der Oberschenkelknochen", "Das Wadenbein", "Das Kreuzbein"] }],
+          "ex": "Der Oberschenkelknochen ist am längsten; sein Kopf bildet mit dem Becken das Hüftgelenk." },
+        { "id": "skelett.l06.q2", "goal": "skelett.g14", "op": "Beschreibe", "type": "mc", "v": [
+          { "q": "Welcher Unterschenkelknochen ist dick und trägt das Körpergewicht?", "a": ["Das Schienbein", "Das Wadenbein", "Die Elle"] },
+          { "q": "Welcher Knochen liegt dünn an der Außenseite des Unterschenkels?", "a": ["Das Wadenbein", "Das Schienbein", "Die Speiche"] }],
+          "ex": "Schienbein: dick, vorne, trägt. Wadenbein: dünn, außen." },
+        { "id": "skelett.l06.q3", "goal": "skelett.g15", "op": "Erkläre", "type": "mc", "v": [
+          { "q": "Das spitze Gelenk am Hinterbein des Hundes zeigt nach hinten. Was ist es?", "a": ["Die Ferse mit dem Sprunggelenk", "Das Knie", "Die Hüfte"] },
+          { "q": "Wo liegt das Knie beim Hund?", "a": ["Hoch oben, dicht am Bauch", "Direkt über der Pfote", "Am Schwanz"] }],
+          "ex": "Bei Hund, Katze und Pferd steht die Ferse hoch. Das nach hinten zeigende Gelenk ist die Ferse." },
+        { "id": "skelett.l06.q4", "goal": "skelett.g13", "op": "Ordne zu", "type": "mc", "v": [
+          { "q": "Welche Reihenfolge ist richtig (von oben nach unten)?", "a": ["Oberschenkel – Schienbein – Fußwurzel – Mittelfuß – Zehen", "Schienbein – Oberschenkel – Mittelfuß – Fußwurzel – Zehen", "Oberschenkel – Fußwurzel – Schienbein – Zehen – Mittelfuß"] },
+          { "q": "Was folgt beim Bein direkt auf Schienbein und Wadenbein?", "a": ["Die Fußwurzelknochen", "Die Mittelfußknochen", "Die Kniescheibe"] }],
+          "ex": "Oberschenkel – (Kniescheibe) – Schienbein/Wadenbein – Fußwurzel – Mittelfuß – Zehen." },
+        { "id": "skelett.l06.q5", "goal": "skelett.g13", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Wo liegt die Kniescheibe?", "a": ["Vorne vor dem Kniegelenk", "Hinten an der Ferse", "Im Becken"] },
+          { "q": "Welcher kleine Knochen liegt in der Sehne vor dem Knie?", "a": ["Die Kniescheibe", "Das Fersenbein", "Das Steißbein"] }],
+          "ex": "Die Kniescheibe liegt vorne vor dem Knie in der Sehne des Oberschenkelmuskels." }
+      ],
+      "merken": { "summary": ["Oberschenkelknochen – Kniescheibe – Schienbein und Wadenbein – Fußwurzel – Mittelfuß – Zehen.", "Schienbein dick und tragend, Wadenbein dünn und außen.", "Bei Hund, Katze und Pferd ist das nach hinten zeigende Gelenk die Ferse, nicht das Knie."],
+        "terms": ["Oberschenkelknochen", "Kniescheibe", "Schienbein", "Wadenbein", "Fußwurzelknochen", "Fersenbein", "Mittelfußknochen", "Zehenknochen"] }
+    },
+    {
+      "id": "skelett.l07", "lessonId": "skelett:l07", "stableId": "bio.skelett.lesson-07", "minutes": 12,
+      "title": "Gelenke", "goals": ["skelett.g16", "skelett.g17"],
+      "entdecken": { "text": "Deinen Arm kannst du an der Schulter im Kreis schwingen. Am Ellenbogen geht das nicht – dort kannst du nur beugen und strecken.", "question": "Warum sind die beiden Gelenke so verschieden beweglich?" },
+      "lernen": [
+        { "h": "Wo zwei Knochen sich treffen", "p": "Ein Gelenk ist eine bewegliche Verbindung zwischen zwei Knochen. Das Ende des einen Knochens ist gewölbt; es heißt Gelenkkopf. Das Ende des anderen Knochens ist ausgehöhlt; es heißt Gelenkpfanne. Beide Enden sind mit glattem Gelenkknorpel überzogen. Zwischen ihnen liegt ein schmaler Gelenkspalt mit Gelenkschmiere. Sie wirkt wie Öl. Eine feste Gelenkkapsel umhüllt das ganze Gelenk, Bänder halten es zusammen." },
+        { "h": "Kugelgelenk", "p": "Beim Kugelgelenk sitzt ein kugelförmiger Gelenkkopf in einer runden Pfanne. Es ist in alle Richtungen beweglich. Beispiele: Schultergelenk und Hüftgelenk." },
+        { "h": "Scharniergelenk", "p": "Das Scharniergelenk funktioniert wie das Scharnier einer Tür. Es lässt sich nur in eine Richtung beugen und strecken. Beispiele: Ellenbogengelenk, Kniegelenk und die Gelenke zwischen den Fingergliedern." },
+        { "h": "Sattelgelenk und Drehgelenk", "p": "Das Sattelgelenk sitzt an der Wurzel des Daumens. Es erlaubt Bewegungen in zwei Richtungen – deshalb kann der Daumen die anderen Finger berühren. Beim Drehgelenk dreht sich ein Knochen um einen anderen. Ein Drehgelenk zwischen dem ersten und zweiten Halswirbel lässt dich den Kopf drehen, wenn du 'Nein' schüttelst." }
+      ],
+      "anschauen": { "diagram": "gelenk", "caption": "Bau eines Gelenks (Schema). Tippe auf die Teile." },
+      "ausprobieren": [
+        { "type": "match", "prompt": "Ordne jedem Gelenktyp ein Beispiel zu.", "pairs": [["Kugelgelenk", "Hüftgelenk"], ["Scharniergelenk", "Kniegelenk"], ["Sattelgelenk", "Daumenwurzel"], ["Drehgelenk", "zwischen 1. und 2. Halswirbel"]] },
+        { "type": "diagramtap", "diagram": "gelenk", "prompt": "Tippe auf die Teile des Gelenks.", "parts": ["kopf", "pfanne", "knorpel", "kapsel", "schmiere"] }
+      ],
+      "pruefen": [
+        { "id": "skelett.l07.q1", "goal": "skelett.g16", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Wie heißt das gewölbte Ende eines Knochens im Gelenk?", "a": ["Gelenkkopf", "Gelenkpfanne", "Gelenkkapsel"] },
+          { "q": "Das ausgehöhlte Gegenstück zum Gelenkkopf heißt …", "a": ["… Gelenkpfanne.", "… Gelenkspalt.", "… Bandscheibe."] }],
+          "ex": "Gelenkkopf (gewölbt) passt in die Gelenkpfanne (ausgehöhlt)." },
+        { "id": "skelett.l07.q2", "goal": "skelett.g16", "op": "Erkläre", "type": "mc", "v": [
+          { "q": "Wozu dient die Gelenkschmiere?", "a": ["Sie lässt die Knochen reibungsarm gleiten.", "Sie bildet Blutzellen.", "Sie macht den Knochen hart."] },
+          { "q": "Was würde ohne Gelenkknorpel und Gelenkschmiere passieren?", "a": ["Die Knochen würden aneinander reiben und sich abnutzen.", "Die Knochen würden schneller wachsen.", "Nichts – sie sind unwichtig."] }],
+          "ex": "Glatter Knorpel und Gelenkschmiere verhindern Reibung." },
+        { "id": "skelett.l07.q3", "goal": "skelett.g17", "op": "Ordne zu", "type": "mc", "v": [
+          { "q": "Welches Gelenk ist ein Kugelgelenk?", "a": ["Das Hüftgelenk", "Das Kniegelenk", "Das Ellenbogengelenk"] },
+          { "q": "Welches Gelenk ist in alle Richtungen beweglich?", "a": ["Das Schultergelenk", "Das Kniegelenk", "Ein Fingergelenk"] }],
+          "ex": "Schulter und Hüfte sind Kugelgelenke." },
+        { "id": "skelett.l07.q4", "goal": "skelett.g17", "op": "Ordne zu", "type": "mc", "v": [
+          { "q": "Welches Gelenk funktioniert wie das Scharnier einer Tür?", "a": ["Das Kniegelenk", "Das Hüftgelenk", "Das Schultergelenk"] },
+          { "q": "Das Ellenbogengelenk ist ein …", "a": ["… Scharniergelenk.", "… Kugelgelenk.", "… Sattelgelenk."] }],
+          "ex": "Knie, Ellenbogen und Fingergelenke sind Scharniergelenke." },
+        { "id": "skelett.l07.q5", "goal": "skelett.g17", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Wo findet man ein Sattelgelenk?", "a": ["An der Wurzel des Daumens", "Im Knie", "Zwischen den Rippen"] },
+          { "q": "Welches Gelenk erlaubt dir, den Kopf zu drehen?", "a": ["Ein Drehgelenk zwischen den ersten Halswirbeln", "Ein Kugelgelenk im Kiefer", "Ein Scharniergelenk im Schädel"] }],
+          "ex": "Sattelgelenk: Daumenwurzel. Drehgelenk: zwischen 1. und 2. Halswirbel." }
+      ],
+      "merken": { "summary": ["Gelenk: Gelenkkopf + Gelenkpfanne, Gelenkknorpel, Gelenkspalt mit Gelenkschmiere, Gelenkkapsel, Bänder.", "Kugelgelenk (Schulter, Hüfte), Scharniergelenk (Knie, Ellenbogen), Sattelgelenk (Daumen), Drehgelenk (1./2. Halswirbel)."],
+        "terms": ["Gelenk", "Gelenkkopf", "Gelenkpfanne", "Gelenkknorpel", "Gelenkkapsel", "Gelenkschmiere", "Kugelgelenk", "Scharniergelenk", "Sattelgelenk", "Drehgelenk"] }
+    },
+    {
+      "id": "skelett.l08", "lessonId": "skelett:l08", "stableId": "bio.skelett.lesson-08", "minutes": 13,
+      "title": "Muskeln, Sehnen und Haltung", "goals": ["skelett.g18", "skelett.g19", "skelett.g20"],
+      "entdecken": { "text": "Lege deine linke Hand auf den Oberarm deines rechten Arms und beuge den rechten Arm langsam. Dann strecke ihn wieder.", "question": "Welcher Muskel wird beim Beugen dick und hart – und welcher beim Strecken?" },
+      "lernen": [
+        { "h": "Muskeln können nur ziehen", "p": "Ein Muskel kann sich nur zusammenziehen. Dabei wird er kürzer und dicker. Er kann sich aber nicht selbst wieder lang machen und auch nicht schieben. Deshalb arbeiten Muskeln immer paarweise als Gegenspieler." },
+        { "h": "Beuger und Strecker", "p": "Am Oberarm liegen zwei Gegenspieler. Der Bizeps liegt vorne. Wenn er sich zusammenzieht, beugt er den Unterarm – er ist der Beuger. Der Trizeps liegt hinten. Wenn er sich zusammenzieht, streckt er den Arm – er ist der Strecker. Während der eine Muskel arbeitet, entspannt sich der andere und wird gedehnt. Dieses Zusammenspiel heißt Gegenspielerprinzip. Knochen wirken dabei wie Hebel." },
+        { "h": "Sehnen und Bänder", "p": "Muskeln sind über Sehnen an den Knochen befestigt. Sehnen sind sehr fest und kaum dehnbar. Die dickste Sehne des Menschen ist die Achillessehne; sie verbindet den Wadenmuskel mit dem Fersenbein. Bänder dagegen verbinden Knochen mit Knochen und halten die Gelenke zusammen. Merke: Sehne = Muskel an Knochen, Band = Knochen an Knochen." },
+        { "h": "Gute Haltung schützt das Skelett", "p": "Falsche Belastung kann zu Haltungsschäden führen, zum Beispiel zu einem Rundrücken. Das hilft: den Schulranzen mit beiden Gurten eng am Rücken tragen und nicht zu schwer packen; schwere Dinge aus den Knien mit geradem Rücken heben; nicht stundenlang krumm sitzen; sich viel bewegen. Bewegung stärkt die Muskeln, die die Wirbelsäule halten." }
+      ],
+      "anschauen": { "diagram": "arm", "caption": "Bizeps (Beuger) und Trizeps (Strecker). Bewege den Regler und beobachte, welcher Muskel sich verkürzt." },
+      "ausprobieren": [
+        { "type": "experiment", "diagram": "arm", "prompt": "Virtuelles Experiment: Beuge den Arm mit dem Regler vollständig und strecke ihn wieder. Beantworte dann die Frage.", "q": "Was passiert mit dem Bizeps, wenn der Arm gebeugt wird?", "a": ["Er zieht sich zusammen und wird dicker.", "Er wird lang und dünn.", "Er bleibt genau gleich."] },
+        { "type": "sort", "prompt": "Verbindet es Muskel mit Knochen oder Knochen mit Knochen? Sortiere.", "categories": ["Sehne", "Band"], "items": [["verbindet Muskel und Knochen", "Sehne"], ["Achillessehne an der Ferse", "Sehne"], ["hält das Kniegelenk zusammen", "Band"], ["verbindet Knochen mit Knochen", "Band"]] }
+      ],
+      "pruefen": [
+        { "id": "skelett.l08.q1", "goal": "skelett.g18", "op": "Erkläre", "type": "mc", "v": [
+          { "q": "Warum braucht jeder Muskel einen Gegenspieler?", "a": ["Ein Muskel kann nur ziehen, nicht schieben.", "Ein Muskel kann nur schieben, nicht ziehen.", "Damit der Knochen weich bleibt."] },
+          { "q": "Was kann ein Muskel selbst NICHT?", "a": ["Sich selbst wieder lang machen", "Sich zusammenziehen", "Am Knochen ziehen"] }],
+          "ex": "Muskeln können sich nur verkürzen. Der Gegenspieler zieht den Knochen zurück." },
+        { "id": "skelett.l08.q2", "goal": "skelett.g18", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Welcher Muskel beugt den Arm?", "a": ["Der Bizeps", "Der Trizeps", "Der Wadenmuskel"] },
+          { "q": "Welcher Muskel streckt den Arm?", "a": ["Der Trizeps", "Der Bizeps", "Die Achillessehne"] }],
+          "ex": "Bizeps = Beuger (vorne), Trizeps = Strecker (hinten)." },
+        { "id": "skelett.l08.q3", "goal": "skelett.g19", "op": "Vergleiche", "type": "mc", "v": [
+          { "q": "Was verbindet einen Muskel mit einem Knochen?", "a": ["Eine Sehne", "Ein Band", "Eine Bandscheibe"] },
+          { "q": "Was verbindet zwei Knochen an einem Gelenk?", "a": ["Bänder", "Sehnen", "Muskeln"] }],
+          "ex": "Sehne: Muskel → Knochen. Band: Knochen → Knochen." },
+        { "id": "skelett.l08.q4", "goal": "skelett.g19", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Die Achillessehne verbindet den Wadenmuskel mit …", "a": ["… dem Fersenbein.", "… der Kniescheibe.", "… dem Becken."] },
+          { "q": "Wo setzt die Achillessehne an?", "a": ["Am Fersenbein", "Am Schienbeinkopf", "Am Oberschenkelknochen"] }],
+          "ex": "Die Achillessehne zieht vom Wadenmuskel zum Fersenbein." },
+        { "id": "skelett.l08.q5", "goal": "skelett.g20", "op": "Begründe", "type": "mc", "v": [
+          { "q": "Wie trägt man einen Schulranzen rückenschonend?", "a": ["Mit beiden Gurten eng am Rücken", "Auf einer Schulter", "Locker tief unten hängend"] },
+          { "q": "Wie hebt man eine schwere Kiste richtig?", "a": ["Aus den Knien mit geradem Rücken", "Mit gestreckten Beinen und rundem Rücken", "Ruckartig mit einem Arm"] }],
+          "ex": "Gleichmäßige Belastung und ein gerader Rücken schützen die Wirbelsäule." }
+      ],
+      "merken": { "summary": ["Muskeln können nur ziehen – deshalb arbeiten Beuger und Strecker als Gegenspieler.", "Bizeps beugt, Trizeps streckt den Arm.", "Sehne: Muskel an Knochen. Band: Knochen an Knochen.", "Haltungsschäden vorbeugen: Ranzen richtig tragen, aus den Knien heben, viel bewegen."],
+        "terms": ["Muskel", "Sehne", "Band", "Beuger", "Strecker", "Gegenspielerprinzip", "Achillessehne"] }
+    },
+    {
+      "id": "skelett.l09", "lessonId": "skelett:l09", "stableId": "bio.skelett.lesson-09", "minutes": 12,
+      "title": "Sohlengänger, Zehengänger, Zehenspitzengänger", "goals": ["skelett.g21", "skelett.g22"],
+      "entdecken": { "text": "Versuche, ganz leise durch das Zimmer zu schleichen. Danach versuche, so schnell wie möglich zu sprinten.", "question": "Auf welchem Teil deines Fußes läufst du dabei jeweils?" },
+      "lernen": [
+        { "h": "Sohlengänger", "p": "Sohlengänger setzen beim Gehen die ganze Fußsohle mit der Ferse auf den Boden. Sie stehen dadurch sehr sicher. Sohlengänger sind zum Beispiel der Mensch, der Bär und der Igel." },
+        { "h": "Zehengänger", "p": "Zehengänger laufen nur auf den Zehen. Die Mittelfußknochen stehen schräg und die Ferse ist hoch über dem Boden. Weiche Ballen unter den Zehen dämpfen die Schritte. Zehengänger sind Hund, Katze, Fuchs und Wolf. So können sie leise schleichen und schnell und ausdauernd laufen. Auch Vögel wie das Haushuhn sind Zehengänger." },
+        { "h": "Zehenspitzengänger", "p": "Zehenspitzengänger berühren den Boden nur mit der Spitze des letzten Zehenglieds. Diese Spitze ist von einem Huf aus Horn umgeben. Deshalb heißen sie auch Huftiere. Das Pferd läuft auf einer einzigen Zehe (Unpaarhufer). Rind und Schwein laufen auf zwei Zehen (Paarhufer). Ihre Beine sind lang, und der lange Mittelfuß wirkt wie ein zusätzlicher Beinabschnitt." },
+        { "h": "Fußhaltung und Fortbewegung", "p": "Je weniger Fläche den Boden berührt und je länger das Bein ist, desto größer werden die Schritte und desto schneller kann das Tier laufen. Fluchttiere wie das Pferd sind deshalb Zehenspitzengänger. Sohlengänger laufen langsamer, stehen aber sicher und können sich gut aufrichten." }
+      ],
+      "anschauen": { "diagram": "gang", "caption": "Drei Fußhaltungen im Vergleich: Mensch (Sohlengänger), Hund (Zehengänger), Pferd (Zehenspitzengänger). Gelb: die Ferse." },
+      "ausprobieren": [
+        { "type": "sort", "prompt": "Sortiere die Tiere nach ihrer Fußhaltung.", "categories": ["Sohlengänger", "Zehengänger", "Zehenspitzengänger"], "items": [["Mensch", "Sohlengänger"], ["Bär", "Sohlengänger"], ["Igel", "Sohlengänger"], ["Hund", "Zehengänger"], ["Katze", "Zehengänger"], ["Fuchs", "Zehengänger"], ["Pferd", "Zehenspitzengänger"], ["Rind", "Zehenspitzengänger"], ["Schwein", "Zehenspitzengänger"]] }
+      ],
+      "pruefen": [
+        { "id": "skelett.l09.q1", "goal": "skelett.g21", "op": "Ordne zu", "type": "mc", "v": [
+          { "q": "Der Hund ist ein …", "a": ["… Zehengänger.", "… Sohlengänger.", "… Zehenspitzengänger."] },
+          { "q": "Zu welcher Gruppe gehört die Katze?", "a": ["Zehengänger", "Sohlengänger", "Zehenspitzengänger"] }],
+          "ex": "Hund und Katze laufen auf den Zehen – Zehengänger." },
+        { "id": "skelett.l09.q2", "goal": "skelett.g21", "op": "Ordne zu", "type": "mc", "v": [
+          { "q": "Welches Tier ist ein Zehenspitzengänger?", "a": ["Das Pferd", "Der Bär", "Die Katze"] },
+          { "q": "Welche Tiere laufen auf den Spitzen der Zehen mit Hufen?", "a": ["Pferd, Rind und Schwein", "Hund, Katze und Fuchs", "Mensch, Bär und Igel"] }],
+          "ex": "Huftiere sind Zehenspitzengänger." },
+        { "id": "skelett.l09.q3", "goal": "skelett.g21", "op": "Beschreibe", "type": "mc", "v": [
+          { "q": "Woran erkennt man einen Sohlengänger?", "a": ["Er setzt die ganze Sohle mit der Ferse auf.", "Er läuft auf Hufen.", "Er berührt den Boden nur mit den Krallen."] },
+          { "q": "Welches Tier setzt wie der Mensch die ganze Fußsohle auf?", "a": ["Der Bär", "Das Pferd", "Der Hund"] }],
+          "ex": "Sohlengänger: ganze Fußsohle mit Ferse – Mensch, Bär, Igel." },
+        { "id": "skelett.l09.q4", "goal": "skelett.g22", "op": "Begründe", "type": "mc", "v": [
+          { "q": "Warum kann ein Pferd schnell fliehen?", "a": ["Lange Beine und kleine Auflagefläche ermöglichen große, schnelle Schritte.", "Es setzt die ganze Fußsohle auf.", "Es hat besonders kurze Beine."] },
+          { "q": "Welchen Vorteil haben Zehenspitzengänger?", "a": ["Sie können sehr schnell laufen.", "Sie stehen besonders sicher auf zwei Beinen.", "Sie können gut klettern."] }],
+          "ex": "Lange Beine, wenig Bodenkontakt: große Schritte und hohe Geschwindigkeit." },
+        { "id": "skelett.l09.q5", "goal": "skelett.g22", "op": "Erkläre", "type": "mc", "v": [
+          { "q": "Wie kann sich eine Katze lautlos anschleichen?", "a": ["Sie läuft auf den Zehen; weiche Ballen dämpfen die Schritte.", "Sie hat Hufe aus Horn.", "Sie setzt die Ferse zuerst auf."] },
+          { "q": "Was dämpft bei Zehengängern die Schritte?", "a": ["Die weichen Ballen", "Die Hufe", "Die Fersen"] }],
+          "ex": "Ballen unter den Zehen federn und dämpfen – ideal für Schleichjäger." }
+      ],
+      "merken": { "summary": ["Sohlengänger (Mensch, Bär, Igel): ganze Sohle, sicherer Stand.", "Zehengänger (Hund, Katze, Fuchs): auf den Zehen, Ballen, leise und schnell.", "Zehenspitzengänger (Pferd, Rind, Schwein): Zehenspitzen im Huf, sehr schnelle Läufer."],
+        "terms": ["Sohlengänger", "Zehengänger", "Zehenspitzengänger", "Huf", "Extremitäten"] }
+    },
+    {
+      "id": "skelett.l10", "lessonId": "skelett:l10", "stableId": "bio.skelett.lesson-10", "minutes": 15,
+      "title": "Skelette im Vergleich: Bau und Bewegung", "goals": ["skelett.g23", "skelett.g24", "skelett.g25"],
+      "entdecken": { "text": "Ein Pferd und ein Mensch sehen ganz verschieden aus. Trotzdem findest du im Bein des Pferdes einen Oberschenkelknochen, ein Schienbein und eine Ferse – genau wie bei dir.", "question": "Warum haben so verschiedene Tiere dieselben Knochen?" },
+      "lernen": [
+        { "h": "Ein gemeinsamer Bauplan", "p": "Alle Säugetiere haben einen gemeinsamen Bauplan: Schädel, Wirbelsäule mit 7 Halswirbeln, Brustkorb, Schulter- und Beckengürtel und vier Gliedmaßen mit denselben Knochen – vom Oberarm- bzw. Oberschenkelknochen bis zu den Zehen. Die Knochen sind bei jeder Tierart anders lang und anders geformt, weil sie an die Lebensweise angepasst sind." },
+        { "h": "Mensch und Vierbeiner", "p": "Der Mensch geht aufrecht auf zwei Beinen. Seine Wirbelsäule ist doppelt-S-förmig, das Becken ist breit wie eine Schüssel, die Beine sind lang und kräftig. Die Arme werden nicht zum Laufen gebraucht; die Hand mit dem gegenüberstellbaren Daumen kann greifen. Bei Vierbeinern ist die Wirbelsäule wie eine Brücke zwischen den Vorder- und Hinterbeinen gespannt. Alle vier Beine tragen das Gewicht." },
+        { "h": "Pferd: gebaut für die Flucht", "p": "Das Pferd ist ein Fluchttier der offenen Steppe. Es läuft auf einer einzigen Zehe im Huf. Mittelhand und Mittelfuß bestehen aus je einem langen Röhrbein; daneben liegen nur dünne Reste weiterer Mittelhandknochen, die Griffelbeine. Elle und Wadenbein sind zurückgebildet. Die Beine sind dadurch lang, leicht und stabil – ideal für schnelles Laufen." },
+        { "h": "Hund und Katze: zwei Jäger", "p": "Die Katze ist ein Schleichjäger. Ihre Wirbelsäule ist sehr biegsam, ihr Schlüsselbein winzig. So kann sie sich lautlos anschleichen und weit springen. Ihre Krallen kann sie einziehen. Der Hund stammt vom Wolf ab, einem ausdauernden Hetzjäger. Er hat lange, kräftige Beine, seine Krallen sind nicht einziehbar und geben beim Laufen Halt." }
+      ],
+      "anschauen": { "atlas": "pferd", "compare": ["mensch", "katze"], "highlight": ["mittelhand", "mittelfuss", "elle", "wadenbein"], "caption": "Pferd: Röhrbein (Mittelhand/Mittelfuß) lang, Elle und Wadenbein zurückgebildet. Vergleiche mit Mensch und Katze." },
+      "ausprobieren": [
+        { "type": "tapbone", "atlas": "pferd", "prompt": "Finde beim Pferd die Knochen, die beim Menschen so heißen.", "bones": ["oberschenkel", "mittelhand", "fusswurzel", "oberarm"] },
+        { "type": "free", "prompt": "Erkläre in einem ganzen Satz, warum das Pferd schnell laufen kann.", "model": "Das Pferd kann schnell laufen, weil es lange Beine hat und als Zehenspitzengänger nur mit einer Zehe im Huf den Boden berührt.", "keywords": [["lang", "lange"], ["zehe", "zehenspitz", "huf"]] }
+      ],
+      "pruefen": [
+        { "id": "skelett.l10.q1", "goal": "skelett.g23", "op": "Erkläre", "type": "mc", "v": [
+          { "q": "Warum findet man bei Mensch und Pferd dieselben Knochen?", "a": ["Alle Säugetiere haben einen gemeinsamen Bauplan.", "Das ist reiner Zufall.", "Pferde sind aus Menschen entstanden."] },
+          { "q": "Was haben die Skelette aller Säugetiere gemeinsam?", "a": ["Denselben Bauplan mit denselben Knochen", "Genau gleich lange Knochen", "Gar nichts"] }],
+          "ex": "Gleicher Bauplan, aber Form und Länge der Knochen sind an die Lebensweise angepasst." },
+        { "id": "skelett.l10.q2", "goal": "skelett.g24", "op": "Vergleiche", "type": "mc", "v": [
+          { "q": "Welche Form hat die Wirbelsäule des Menschen?", "a": ["Doppel-S-Form", "Gerade wie ein Stab", "Wie eine Brücke zwischen vier Beinen"] },
+          { "q": "Was ist ein Merkmal des aufrechten Gangs?", "a": ["Ein breites, schüsselförmiges Becken", "Vier gleich lange Beine", "Ein langer Schwanz"] }],
+          "ex": "Aufrechter Gang: Doppel-S-Wirbelsäule und Schüsselbecken." },
+        { "id": "skelett.l10.q3", "goal": "skelett.g25", "op": "Nenne", "type": "mc", "v": [
+          { "q": "Auf wie vielen Zehen läuft das Pferd an jedem Bein?", "a": ["Auf einer", "Auf zwei", "Auf fünf"] },
+          { "q": "Wie heißt der lange Mittelhandknochen des Pferdes?", "a": ["Röhrbein", "Griffelbein", "Hufbein"] }],
+          "ex": "Das Pferd läuft auf einer Zehe; Mittelhand/Mittelfuß bilden das Röhrbein." },
+        { "id": "skelett.l10.q4", "goal": "skelett.g25", "op": "Begründe", "type": "mc", "v": [
+          { "q": "Warum kann die Katze so weit springen und sich biegen?", "a": ["Ihre Wirbelsäule ist sehr biegsam.", "Sie hat 18 Brustwirbel.", "Sie hat Hufe."] },
+          { "q": "Welches Merkmal passt zum Schleichjäger Katze?", "a": ["Biegsame Wirbelsäule und einziehbare Krallen", "Ein Huf aus Horn", "Ein besonders langes Röhrbein"] }],
+          "ex": "Biegsame Wirbelsäule, einziehbare Krallen, kleines Schlüsselbein – angepasst an Anschleichen und Springen." },
+        { "id": "skelett.l10.q5", "goal": "skelett.g25", "op": "Vergleiche", "type": "mc", "v": [
+          { "q": "Welcher Jäger ist auf Ausdauer gebaut?", "a": ["Der Hund (vom Wolf, einem Hetzjäger)", "Die Katze (ein Schleichjäger)", "Das Pferd (ein Pflanzenfresser)"] },
+          { "q": "Warum sind die Krallen des Hundes nicht einziehbar?", "a": ["Sie geben beim ausdauernden Laufen Halt.", "Damit er leise schleichen kann.", "Weil Hunde nicht laufen."] }],
+          "ex": "Der Hund ist ein Hetzjäger; feste Krallen wirken wie Spikes." }
+      ],
+      "merken": { "summary": ["Säugetiere haben einen gemeinsamen Bauplan; die Knochen sind an die Lebensweise angepasst.", "Mensch: aufrecht, Doppel-S-Wirbelsäule, Schüsselbecken, Greifhand.", "Pferd: eine Zehe, Röhrbein, Elle und Wadenbein zurückgebildet – Fluchttier.", "Katze: biegsamer Schleichjäger. Hund: ausdauernder Hetzjäger."],
+        "terms": ["Gliedmaßen", "Extremitäten", "Röhrbein", "Huf", "Zehenspitzengänger"] }
+    }
+  ],
+  "check": [
+    { "id": "skelett.check.01", "goal": "skelett.g01", "op": "Nenne", "type": "mc", "v": [{ "q": "Welcher Knochen schützt das Gehirn?", "a": ["Der Schädel", "Das Becken", "Das Brustbein"] }], "ex": "Der Hirnschädel umschließt das Gehirn." },
+    { "id": "skelett.check.02", "goal": "skelett.g05", "op": "Ordne zu", "type": "mc", "v": [{ "q": "Welcher Abschnitt der Wirbelsäule liegt direkt hinter dem Kopf?", "a": ["Die Halswirbel", "Die Lendenwirbel", "Das Kreuzbein"] }], "ex": "Vom Kopf aus: Halswirbel zuerst." },
+    { "id": "skelett.check.03", "goal": "skelett.g06", "op": "Nenne", "type": "mc", "v": [{ "q": "Ein Pferd hat einen langen Hals. Wie viele Halswirbel hat es?", "a": ["7", "18", "24"] }], "ex": "Auch das Pferd hat 7 Halswirbel." },
+    { "id": "skelett.check.04", "goal": "skelett.g08", "op": "Nenne", "type": "mc", "v": [{ "q": "Welcher Knochen liegt vorne in der Mitte des Brustkorbs?", "a": ["Das Brustbein", "Das Schulterblatt", "Das Kreuzbein"] }], "ex": "Die Rippen sind vorne mit dem Brustbein verbunden." },
+    { "id": "skelett.check.05", "goal": "skelett.g12", "op": "Ordne zu", "type": "tap", "atlas": "mensch", "v": [{ "q": "Tippe auf die Elle.", "bone": "elle" }], "ex": "Die Elle liegt auf der Kleinfingerseite und bildet die Ellenbogenspitze." },
+    { "id": "skelett.check.06", "goal": "skelett.g14", "op": "Ordne zu", "type": "tap", "atlas": "mensch", "v": [{ "q": "Tippe auf das Wadenbein.", "bone": "wadenbein" }], "ex": "Das Wadenbein ist dünn und liegt außen am Unterschenkel." },
+    { "id": "skelett.check.07", "goal": "skelett.g15", "op": "Beschrifte", "type": "tap", "atlas": "hund", "v": [{ "q": "Tippe beim Hund auf die Knochen mit der Ferse.", "bone": "fusswurzel" }], "ex": "Die Ferse gehört zu den Fußwurzelknochen und steht beim Hund hoch." },
+    { "id": "skelett.check.08", "goal": "skelett.g13", "op": "Beschrifte", "type": "tap", "atlas": "pferd", "v": [{ "q": "Tippe beim Pferd auf den Oberschenkelknochen.", "bone": "oberschenkel" }], "ex": "Der Oberschenkelknochen sitzt mit dem Kopf im Becken." },
+    { "id": "skelett.check.09", "goal": "skelett.g16", "op": "Erkläre", "type": "mc", "v": [{ "q": "Was umhüllt ein Gelenk und hält die Gelenkschmiere zusammen?", "a": ["Die Gelenkkapsel", "Die Knochenhaut", "Die Bandscheibe"] }], "ex": "Die Gelenkkapsel umschließt das Gelenk." },
+    { "id": "skelett.check.10", "goal": "skelett.g17", "op": "Ordne zu", "type": "mc", "v": [{ "q": "Welches Gelenk ist ein Scharniergelenk?", "a": ["Ein Fingergelenk", "Das Hüftgelenk", "Das Schultergelenk"] }], "ex": "Fingergelenke lassen sich nur beugen und strecken." },
+    { "id": "skelett.check.11", "goal": "skelett.g18", "op": "Erkläre", "type": "mc", "v": [{ "q": "Du streckst den Arm. Welcher Muskel zieht sich zusammen?", "a": ["Der Trizeps", "Der Bizeps", "Beide gleichzeitig gleich stark"] }], "ex": "Beim Strecken verkürzt sich der Trizeps, der Bizeps wird gedehnt." },
+    { "id": "skelett.check.12", "goal": "skelett.g19", "op": "Vergleiche", "type": "mc", "v": [{ "q": "Ein Fußballspieler hat sich ein Band im Knie verletzt. Was ist beschädigt?", "a": ["Eine Verbindung zwischen zwei Knochen", "Eine Verbindung zwischen Muskel und Knochen", "Das Knochenmark"] }], "ex": "Bänder verbinden Knochen mit Knochen." },
+    { "id": "skelett.check.13", "goal": "skelett.g21", "op": "Ordne zu", "type": "mc", "v": [{ "q": "Der Igel setzt die ganze Fußsohle auf. Er ist ein …", "a": ["… Sohlengänger.", "… Zehengänger.", "… Zehenspitzengänger."] }], "ex": "Ganze Sohle = Sohlengänger." },
+    { "id": "skelett.check.14", "goal": "skelett.g25", "op": "Begründe", "type": "mc", "v": [{ "q": "Welches Merkmal des Pferdebeins ist eine Anpassung an schnelles Laufen?", "a": ["Nur eine Zehe und ein langes Röhrbein", "Ein großes Schlüsselbein", "Breite, flache Fußsohlen"] }], "ex": "Lange, leichte Beine mit einer Zehe – Anpassung an Flucht." },
+    { "id": "skelett.check.15", "goal": "skelett.g09", "op": "Vergleiche", "type": "mc", "v": [{ "q": "Wie sind die Vorderbeine des Hundes mit dem Rumpf verbunden?", "a": ["Vor allem über Muskeln", "Über ein großes Schlüsselbein", "Über das Becken"] }], "ex": "Ohne richtiges Schlüsselbein halten Muskeln das Schulterblatt am Rumpf." },
+    { "id": "skelett.check.16", "goal": "skelett.g10", "op": "Ordne zu", "type": "tap", "atlas": "katze", "v": [{ "q": "Tippe bei der Katze auf das Becken.", "bone": "becken" }], "ex": "Das Becken liegt hinten an der Wirbelsäule beim Kreuzbein." }
+  ],
+  "freeTasks": [
+    { "id": "skelett.free.01", "goal": "skelett.g01", "op": "Nenne", "q": "Nenne die vier Aufgaben des Skeletts.", "model": "Das Skelett stützt den Körper, schützt Organe, ermöglicht zusammen mit den Muskeln Bewegung und bildet im roten Knochenmark Blutzellen.", "keywords": [["stütz"], ["schütz", "schutz"], ["beweg"], ["blut"]] },
+    { "id": "skelett.free.02", "goal": "skelett.g18", "op": "Erkläre", "q": "Erkläre das Gegenspielerprinzip am Beispiel des Arms.", "model": "Muskeln können nur ziehen. Der Bizeps zieht sich zusammen und beugt den Arm, der Trizeps zieht sich zusammen und streckt ihn. Sie sind Gegenspieler.", "keywords": [["bizeps", "beuger"], ["trizeps", "strecker"], ["zieh", "zusammen"]] },
+    { "id": "skelett.free.03", "goal": "skelett.g15", "op": "Begründe", "q": "Begründe, warum das nach hinten zeigende Gelenk am Hinterbein des Hundes nicht das Knie ist.", "model": "Der Hund ist ein Zehengänger. Seine Ferse steht hoch über dem Boden. Das nach hinten zeigende Gelenk ist das Sprunggelenk mit der Ferse; das Knie liegt weiter oben am Bauch.", "keywords": [["ferse", "sprung"], ["knie"], ["zehengänger", "zehen", "oben", "bauch"]] },
+    { "id": "skelett.free.04", "goal": "skelett.g24", "op": "Vergleiche", "q": "Vergleiche die Wirbelsäule von Mensch und Hund.", "model": "Beide haben sieben Halswirbel. Der Mensch hat 12 Brust- und 5 Lendenwirbel und eine doppelt-S-förmige Wirbelsäule. Der Hund hat 13 Brust- und 7 Lendenwirbel, einen Schwanz, und seine Wirbelsäule ist wie eine Brücke gespannt.", "keywords": [["sieben", "7"], ["s-form", "doppel", "s-förm"], ["brücke", "schwanz", "13", "lenden"]] }
+  ]
+}

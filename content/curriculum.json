@@ -1,0 +1,294 @@
+{
+ "version": "curriculum-2026-12-11",
+ "schoolYear": "2026/2027",
+ "grade": 5,
+ "school": "Realschule (NRW)",
+ "sources": {
+  "klp": "Kernlehrplan für die Realschule in NRW, Biologie, Heft 3309 (2011): https://lehrplannavigator.nrw.de/system/files/media/document/file/klp_rs_bi.pdf",
+  "silp": "Beispiel eines schulinternen Lehrplans Realschule Biologie: https://lehrplannavigator.nrw.de/system/files/media/document/file/silp_rs_bi.pdf"
+ },
+ "order": [
+  "skelett",
+  "tiere",
+  "wirbeltiere",
+  "pflanzen",
+  "lebensraeume",
+  "wissenschaft",
+  "jahreslauf",
+  "koerper",
+  "sinne",
+  "entwicklung",
+  "labor"
+ ],
+ "territories": [
+  {
+   "id": "tierwelt",
+   "title": "Tierwelt",
+   "desc": "Haustiere und Nutztiere",
+   "icon": "paw"
+  },
+  {
+   "id": "skelett-labor",
+   "title": "Skelett-Labor",
+   "desc": "Knochen, Gelenke und Bewegung",
+   "icon": "bone"
+  },
+  {
+   "id": "wildnis",
+   "title": "Wildnis",
+   "desc": "Wirbeltiere und Wirbellose",
+   "icon": "leaf"
+  },
+  {
+   "id": "pflanzenreich",
+   "title": "Pflanzenreich",
+   "desc": "Blüten, Samen, Fotosynthese",
+   "icon": "flower"
+  },
+  {
+   "id": "wald-wasser",
+   "title": "Wald und Wasser",
+   "desc": "Lebensräume und Jahreslauf",
+   "icon": "tree"
+  },
+  {
+   "id": "koerper-labor",
+   "title": "Körper-Labor",
+   "desc": "Ernährung, Atmung, Entwicklung",
+   "icon": "heart"
+  },
+  {
+   "id": "sinneswelt",
+   "title": "Sinneswelt",
+   "desc": "Auge, Ohr, Haut",
+   "icon": "eye"
+  },
+  {
+   "id": "forschungsstation",
+   "title": "Forschungsstation",
+   "desc": "Experimente und Methoden",
+   "icon": "lens"
+  }
+ ],
+ "modules": [
+  {
+   "id": "wissenschaft",
+   "title": "Biologie – die Wissenschaft vom Leben",
+   "klp": "IF3 (Zellen, Mikroskopieren); prozessbezogene Kompetenzen Erkenntnisgewinnung",
+   "school": "Realschule (NRW)",
+   "status": "geplant",
+   "territory": "forschungsstation",
+   "grade": 5,
+   "topics": [
+    "Kennzeichen des Lebendigen",
+    "Lebewesen und unbelebte Natur",
+    "Beobachten, beschreiben, vergleichen",
+    "Biologische Fachbegriffe",
+    "Einfache Experimente",
+    "Lupe und Mikroskop"
+   ]
+  },
+  {
+   "id": "tiere",
+   "title": "Tiere in Obhut des Menschen",
+   "klp": "IF1: Nutzpflanzen und -tiere, Pflanzen- und Tierzucht; Haltungsformen beurteilen",
+   "school": "Realschule (NRW)",
+   "status": "teilweise (Katze, Hund: bisherige Lektionen)",
+   "territory": "tierwelt",
+   "grade": 5,
+   "topics": [
+    "Der Hund",
+    "Die Katze",
+    "Der Wolf",
+    "Das Pferd",
+    "Das Rind",
+    "Das Schwein",
+    "Das Haushuhn",
+    "Haustiere und Nutztiere",
+    "Domestikation und Züchtung",
+    "Artgerechte Tierhaltung",
+    "Verantwortung des Menschen"
+   ]
+  },
+  {
+   "id": "skelett",
+   "title": "Knochen, Skelett und Bewegung",
+   "klp": "IF2: Skelett und Bewegungssystem; Gegenspielerprinzip; Fehlbelastungen. IF1: Wirbeltiere vergleichen",
+   "school": "Realschule (NRW)",
+   "status": "verfügbar",
+   "territory": "skelett-labor",
+   "grade": 5,
+   "topics": [
+    "Aufgaben des Skeletts",
+    "Schädel",
+    "Wirbelsäule",
+    "Rippen, Brustkorb, Schulterblatt, Becken",
+    "Arm und Vorderbein",
+    "Bein und Hinterbein",
+    "Gelenke",
+    "Muskeln, Sehnen, Haltung",
+    "Sohlen-, Zehen-, Zehenspitzengänger",
+    "Skelette im Vergleich"
+   ]
+  },
+  {
+   "id": "wirbeltiere",
+   "title": "Wirbeltiere und wirbellose Tiere",
+   "klp": "IF1: Wirbeltiere und ausgewählte Wirbellose vergleichen; Bestimmungsschlüssel; Fortpflanzung",
+   "school": "Realschule (NRW)",
+   "status": "geplant",
+   "territory": "wildnis",
+   "grade": 5,
+   "topics": [
+    "Säugetiere",
+    "Vögel",
+    "Fische",
+    "Amphibien",
+    "Reptilien",
+    "Insekten",
+    "Spinnentiere",
+    "Regenwürmer und Schnecken",
+    "Gleichwarm und wechselwarm",
+    "Nesthocker und Nestflüchter",
+    "Metamorphose",
+    "Tiere bestimmen"
+   ]
+  },
+  {
+   "id": "pflanzen",
+   "title": "Die Welt der Pflanzen",
+   "klp": "IF1: Bestandteile einer Blütenpflanze; Keimung/Wachstum untersuchen; IF3: Fotosynthese",
+   "school": "Realschule (NRW)",
+   "status": "geplant",
+   "territory": "pflanzenreich",
+   "grade": 5,
+   "topics": [
+    "Aufbau einer Blütenpflanze",
+    "Aufbau einer Blüte",
+    "Bestäubung und Befruchtung",
+    "Samen und Früchte",
+    "Samenverbreitung",
+    "Keimung und Wachstum",
+    "Fotosynthese",
+    "Frühblüher",
+    "Laub- und Nadelbäume",
+    "Nutzpflanzen"
+   ]
+  },
+  {
+   "id": "lebensraeume",
+   "title": "Lebensräume und Naturschutz",
+   "klp": "IF1: Vielfalt, Naturschutz, extreme Lebensräume, Nahrungsbeziehungen",
+   "school": "Realschule (NRW)",
+   "status": "geplant",
+   "territory": "wald-wasser",
+   "grade": 5,
+   "topics": [
+    "Wald, Wiese, Teich",
+    "Nahrungsketten und -netze",
+    "Produzenten und Konsumenten",
+    "Räuber und Beute",
+    "Tarnung",
+    "Extreme Lebensräume",
+    "Arten- und Naturschutz"
+   ]
+  },
+  {
+   "id": "jahreslauf",
+   "title": "Tiere und Pflanzen im Jahreslauf",
+   "klp": "IF3: Angepasstheit an Jahresrhythmik, Überwinterung, Winterfütterung",
+   "school": "Realschule (NRW)",
+   "status": "geplant",
+   "territory": "wald-wasser",
+   "grade": 6,
+   "topics": [
+    "Winterschlaf, Winterruhe, Winterstarre",
+    "Zugvögel und Standvögel",
+    "Winterfell",
+    "Überwinterung von Pflanzen",
+    "Licht und Temperatur"
+   ]
+  },
+  {
+   "id": "koerper",
+   "title": "Der menschliche Körper und Gesundheit",
+   "klp": "IF2: Ernährung, Verdauung, Atmung, Blutkreislauf, Bewegung und Gesundheit",
+   "school": "Realschule (NRW)",
+   "status": "teilweise (Skelett, Muskeln, Haltung im Modul Skelett)",
+   "territory": "koerper-labor",
+   "grade": 6,
+   "topics": [
+    "Menschliches Skelett",
+    "Muskeln und Gelenke",
+    "Nährstoffe und Ernährung",
+    "Verdauung",
+    "Atmung",
+    "Herz und Blutkreislauf",
+    "Gesundheitsvorsorge"
+   ]
+  },
+  {
+   "id": "sinne",
+   "title": "Sinne und Wahrnehmung",
+   "klp": "IF4: Auge, Ohr, Haut, Sinnesleistungen von Tieren",
+   "school": "Realschule (NRW)",
+   "status": "geplant",
+   "territory": "sinneswelt",
+   "grade": 6,
+   "topics": [
+    "Die fünf Sinne",
+    "Auge",
+    "Ohr und Richtungshören",
+    "Haut, Geruch, Geschmack",
+    "Schutz der Sinnesorgane",
+    "Sinne von Mensch und Tier"
+   ]
+  },
+  {
+   "id": "entwicklung",
+   "title": "Entwicklung des Menschen",
+   "klp": "Sexualerziehung (Richtlinien NRW)",
+   "school": "Realschule (NRW)",
+   "status": "geplant",
+   "territory": "koerper-labor",
+   "grade": 6,
+   "topics": [
+    "Pubertät",
+    "Geschlechtsorgane",
+    "Körperpflege",
+    "Befruchtung, Schwangerschaft, Geburt",
+    "Säugling und Kleinkind"
+   ]
+  },
+  {
+   "id": "labor",
+   "title": "Das Forschungslabor",
+   "klp": "Erkenntnisgewinnung: Beobachten, Experimentieren, Tabellen und Diagramme",
+   "school": "Realschule (NRW)",
+   "status": "geplant",
+   "territory": "forschungsstation",
+   "grade": 5,
+   "topics": [
+    "Samen keimen lassen",
+    "Pflanzenwachstum messen",
+    "Blätter vergleichen",
+    "Tiere bestimmen",
+    "Gelenkmodell bauen",
+    "Hypothese und Ergebnis"
+   ]
+  }
+ ],
+ "available": {
+  "skelett": "content/modules/skelett.json"
+ },
+ "legacy": {
+  "tiere": {
+   "href": "tierwelt.html",
+   "topics": [
+    "Die Katze",
+    "Der Hund"
+   ],
+   "note": "Bisherige Lektionen zu Katze und Hund mit Klassenarbeit und Themencheck."
+  }
+ }
+}

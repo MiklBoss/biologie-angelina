@@ -1,0 +1,581 @@
+{
+ "version": "glossar-2026-12-11",
+ "terms": {
+  "Achillessehne": {
+   "de": "die Achillessehne",
+   "uk": "ахіллове сухожилля",
+   "ru": "ахиллово сухожилие",
+   "def": "Dickste Sehne des Menschen; verbindet den Wadenmuskel mit dem Fersenbein."
+  },
+  "Band": {
+   "de": "das Band (die Bänder)",
+   "uk": "зв'язка",
+   "ru": "связка",
+   "def": "Verbindet Knochen mit Knochen und hält Gelenke zusammen."
+  },
+  "Bandscheibe": {
+   "de": "die Bandscheibe",
+   "uk": "міжхребцевий диск",
+   "ru": "межпозвоночный диск",
+   "def": "Knorpelscheibe zwischen zwei Wirbeln; dämpft Stöße."
+  },
+  "Becken": {
+   "de": "das Becken",
+   "uk": "таз",
+   "ru": "таз",
+   "def": "Knochenring, fest mit dem Kreuzbein verbunden; trägt die Hüftgelenke."
+  },
+  "Beuger": {
+   "de": "der Beuger",
+   "uk": "м'яз-згинач",
+   "ru": "мышца-сгибатель",
+   "def": "Muskel, der ein Gelenk beugt, z. B. der Bizeps."
+  },
+  "Brustbein": {
+   "de": "das Brustbein",
+   "uk": "груднина",
+   "ru": "грудина",
+   "def": "Flacher Knochen vorne in der Mitte des Brustkorbs."
+  },
+  "Brustkorb": {
+   "de": "der Brustkorb",
+   "uk": "грудна клітка",
+   "ru": "грудная клетка",
+   "def": "Rippen, Brustwirbel und Brustbein; schützt Herz und Lunge."
+  },
+  "Brustwirbel": {
+   "de": "die Brustwirbel",
+   "uk": "грудні хребці",
+   "ru": "грудные позвонки",
+   "def": "Wirbel, an denen die Rippen sitzen. Mensch 12, Hund/Katze 13, Pferd 18."
+  },
+  "Drehgelenk": {
+   "de": "das Drehgelenk",
+   "uk": "обертовий суглоб",
+   "ru": "вращательный сустав",
+   "def": "Ein Knochen dreht sich um einen anderen, z. B. 1. und 2. Halswirbel."
+  },
+  "Elle": {
+   "de": "die Elle",
+   "uk": "ліктьова кістка",
+   "ru": "локтевая кость",
+   "def": "Unterarmknochen auf der Kleinfingerseite; bildet die Ellenbogenspitze."
+  },
+  "Extremitäten": {
+   "de": "die Extremitäten",
+   "uk": "кінцівки",
+   "ru": "конечности",
+   "def": "Fachwort für Gliedmaßen: Arme und Beine bzw. Vorder- und Hinterbeine."
+  },
+  "Fersenbein": {
+   "de": "das Fersenbein",
+   "uk": "п'яткова кістка",
+   "ru": "пяточная кость",
+   "def": "Größter Fußwurzelknochen; an ihm setzt die Achillessehne an."
+  },
+  "Fingerknochen": {
+   "de": "die Fingerknochen",
+   "uk": "фаланги пальців",
+   "ru": "фаланги пальцев",
+   "def": "Knochen der Finger; Daumen 2, andere Finger je 3 Glieder."
+  },
+  "Fußwurzelknochen": {
+   "de": "die Fußwurzelknochen",
+   "uk": "кістки заплесна",
+   "ru": "кости предплюсны",
+   "def": "Kurze Knochen zwischen Unterschenkel und Mittelfuß; dazu gehört das Fersenbein."
+  },
+  "Gegenspielerprinzip": {
+   "de": "das Gegenspielerprinzip",
+   "uk": "принцип антагоністів",
+   "ru": "принцип антагонистов",
+   "def": "Zwei Muskeln bewegen ein Gelenk in entgegengesetzte Richtungen (Beuger und Strecker)."
+  },
+  "Gelenk": {
+   "de": "das Gelenk",
+   "uk": "суглоб",
+   "ru": "сустав",
+   "def": "Bewegliche Verbindung zwischen zwei Knochen."
+  },
+  "Gelenkkapsel": {
+   "de": "die Gelenkkapsel",
+   "uk": "суглобова капсула",
+   "ru": "суставная капсула",
+   "def": "Feste Hülle um das Gelenk."
+  },
+  "Gelenkknorpel": {
+   "de": "der Gelenkknorpel",
+   "uk": "суглобовий хрящ",
+   "ru": "суставной хрящ",
+   "def": "Glatte Schicht auf den Knochenenden im Gelenk."
+  },
+  "Gelenkkopf": {
+   "de": "der Gelenkkopf",
+   "uk": "суглобова головка",
+   "ru": "суставная головка",
+   "def": "Gewölbtes Knochenende im Gelenk."
+  },
+  "Gelenkpfanne": {
+   "de": "die Gelenkpfanne",
+   "uk": "суглобова западина",
+   "ru": "суставная впадина",
+   "def": "Ausgehöhltes Knochenende, in dem der Gelenkkopf sitzt."
+  },
+  "Gelenkschmiere": {
+   "de": "die Gelenkschmiere",
+   "uk": "синовіальна рідина",
+   "ru": "суставная жидкость",
+   "def": "Flüssigkeit im Gelenkspalt; wirkt wie Öl."
+  },
+  "Gesichtsschädel": {
+   "de": "der Gesichtsschädel",
+   "uk": "лицевий череп",
+   "ru": "лицевой череп",
+   "def": "Teil des Schädels mit Augenhöhlen, Nase und Oberkiefer."
+  },
+  "Gliedmaßen": {
+   "de": "die Gliedmaßen",
+   "uk": "кінцівки",
+   "ru": "конечности",
+   "def": "Arme und Beine bzw. Vorder- und Hinterbeine."
+  },
+  "Halswirbel": {
+   "de": "die Halswirbel",
+   "uk": "шийні хребці",
+   "ru": "шейные позвонки",
+   "def": "Wirbel des Halses; fast alle Säugetiere haben 7."
+  },
+  "Handwurzelknochen": {
+   "de": "die Handwurzelknochen",
+   "uk": "кістки зап'ястка",
+   "ru": "кости запястья",
+   "def": "Kurze Knochen zwischen Unterarm und Mittelhand; beim Menschen 8."
+  },
+  "Hirnschädel": {
+   "de": "der Hirnschädel",
+   "uk": "мозковий череп",
+   "ru": "мозговой череп",
+   "def": "Knochenkapsel um das Gehirn."
+  },
+  "Huf": {
+   "de": "der Huf",
+   "uk": "копито",
+   "ru": "копыто",
+   "def": "Hornschuh um das letzte Zehenglied von Pferd, Rind und Schwein."
+  },
+  "Kniescheibe": {
+   "de": "die Kniescheibe",
+   "uk": "наколінок",
+   "ru": "надколенник",
+   "def": "Kleiner flacher Knochen vorne vor dem Kniegelenk."
+  },
+  "Knochen": {
+   "de": "der Knochen",
+   "uk": "кістка",
+   "ru": "кость",
+   "def": "Hartes Organ aus Kalk und elastischem Eiweißstoff."
+  },
+  "Knochenhaut": {
+   "de": "die Knochenhaut",
+   "uk": "окістя",
+   "ru": "надкостница",
+   "def": "Äußere Hülle des Knochens mit Blutgefäßen und Nerven."
+  },
+  "Knochenmark": {
+   "de": "das Knochenmark",
+   "uk": "кістковий мозок",
+   "ru": "костный мозг",
+   "def": "Gewebe im Inneren des Knochens; das rote Knochenmark bildet Blutzellen."
+  },
+  "Kreuzbein": {
+   "de": "das Kreuzbein",
+   "uk": "крижова кістка",
+   "ru": "крестец",
+   "def": "Aus verwachsenen Wirbeln; mit dem Becken fest verbunden."
+  },
+  "Kugelgelenk": {
+   "de": "das Kugelgelenk",
+   "uk": "кулястий суглоб",
+   "ru": "шаровидный сустав",
+   "def": "Gelenk mit kugeligem Kopf; in alle Richtungen beweglich (Schulter, Hüfte)."
+  },
+  "Lendenwirbel": {
+   "de": "die Lendenwirbel",
+   "uk": "поперекові хребці",
+   "ru": "поясничные позвонки",
+   "def": "Kräftige Wirbel zwischen Brustwirbeln und Kreuzbein. Mensch 5, Hund/Katze 7, Pferd meist 6."
+  },
+  "Mittelfußknochen": {
+   "de": "die Mittelfußknochen",
+   "uk": "плеснові кістки",
+   "ru": "плюсневые кости",
+   "def": "Lange Knochen zwischen Fußwurzel und Zehen."
+  },
+  "Mittelhandknochen": {
+   "de": "die Mittelhandknochen",
+   "uk": "п'ясткові кістки",
+   "ru": "пястные кости",
+   "def": "Lange Knochen zwischen Handwurzel und Fingern; beim Menschen 5."
+  },
+  "Muskel": {
+   "de": "der Muskel",
+   "uk": "м'яз",
+   "ru": "мышца",
+   "def": "Organ, das sich zusammenziehen kann und so Knochen bewegt."
+  },
+  "Oberarmknochen": {
+   "de": "der Oberarmknochen",
+   "uk": "плечова кістка",
+   "ru": "плечевая кость",
+   "def": "Knochen zwischen Schulter und Ellenbogen."
+  },
+  "Oberschenkelknochen": {
+   "de": "der Oberschenkelknochen",
+   "uk": "стегнова кістка",
+   "ru": "бедренная кость",
+   "def": "Längster Knochen des Menschen; zwischen Hüfte und Knie."
+  },
+  "Rippe": {
+   "de": "die Rippe",
+   "uk": "ребро",
+   "ru": "ребро",
+   "def": "Gebogener Knochen des Brustkorbs."
+  },
+  "Röhrbein": {
+   "de": "das Röhrbein",
+   "uk": "гарматна кістка (п'ясткова кістка коня)",
+   "ru": "пястная (плюсневая) кость лошади",
+   "def": "Langer einzelner Mittelhand- bzw. Mittelfußknochen des Pferdes."
+  },
+  "Rückenmark": {
+   "de": "das Rückenmark",
+   "uk": "спинний мозок",
+   "ru": "спинной мозг",
+   "def": "Nervenstrang im Kanal der Wirbelsäule."
+  },
+  "Sattelgelenk": {
+   "de": "das Sattelgelenk",
+   "uk": "сідлоподібний суглоб",
+   "ru": "седловидный сустав",
+   "def": "Gelenk an der Daumenwurzel; Bewegung in zwei Richtungen."
+  },
+  "Scharniergelenk": {
+   "de": "das Scharniergelenk",
+   "uk": "блокоподібний (шарнірний) суглоб",
+   "ru": "блоковидный сустав",
+   "def": "Gelenk, das nur beugen und strecken kann (Knie, Ellenbogen)."
+  },
+  "Schienbein": {
+   "de": "das Schienbein",
+   "uk": "великогомілкова кістка",
+   "ru": "большеберцовая кость",
+   "def": "Dicker, tragender Unterschenkelknochen."
+  },
+  "Schlüsselbein": {
+   "de": "das Schlüsselbein",
+   "uk": "ключиця",
+   "ru": "ключица",
+   "def": "Verbindet beim Menschen Schulterblatt und Brustbein."
+  },
+  "Schulterblatt": {
+   "de": "das Schulterblatt",
+   "uk": "лопатка",
+   "ru": "лопатка",
+   "def": "Flacher dreieckiger Knochen; trägt das Schultergelenk."
+  },
+  "Schwanzwirbel": {
+   "de": "die Schwanzwirbel",
+   "uk": "хвостові хребці",
+   "ru": "хвостовые позвонки",
+   "def": "Wirbel des Schwanzes."
+  },
+  "Schädel": {
+   "de": "der Schädel",
+   "uk": "череп",
+   "ru": "череп",
+   "def": "Knochen des Kopfes: Hirnschädel, Gesichtsschädel, Unterkiefer."
+  },
+  "Sehne": {
+   "de": "die Sehne",
+   "uk": "сухожилля",
+   "ru": "сухожилие",
+   "def": "Verbindet einen Muskel mit einem Knochen."
+  },
+  "Skelett": {
+   "de": "das Skelett",
+   "uk": "скелет",
+   "ru": "скелет",
+   "def": "Knochengerüst des Körpers."
+  },
+  "Sohlengänger": {
+   "de": "der Sohlengänger",
+   "uk": "стопохідна тварина",
+   "ru": "стопоходящее животное",
+   "def": "Tier, das die ganze Fußsohle aufsetzt (Mensch, Bär, Igel)."
+  },
+  "Speiche": {
+   "de": "die Speiche",
+   "uk": "променева кістка",
+   "ru": "лучевая кость",
+   "def": "Unterarmknochen auf der Daumenseite."
+  },
+  "Steißbein": {
+   "de": "das Steißbein",
+   "uk": "куприк",
+   "ru": "копчик",
+   "def": "Rest der Schwanzwirbelsäule beim Menschen."
+  },
+  "Strecker": {
+   "de": "der Strecker",
+   "uk": "м'яз-розгинач",
+   "ru": "мышца-разгибатель",
+   "def": "Muskel, der ein Gelenk streckt, z. B. der Trizeps."
+  },
+  "Unterkiefer": {
+   "de": "der Unterkiefer",
+   "uk": "нижня щелепа",
+   "ru": "нижняя челюсть",
+   "def": "Einziger beweglicher Knochen des Schädels."
+  },
+  "Wadenbein": {
+   "de": "das Wadenbein",
+   "uk": "малогомілкова кістка",
+   "ru": "малоберцовая кость",
+   "def": "Dünner Unterschenkelknochen an der Außenseite."
+  },
+  "Wirbel": {
+   "de": "der Wirbel",
+   "uk": "хребець",
+   "ru": "позвонок",
+   "def": "Einzelner Knochen der Wirbelsäule."
+  },
+  "Wirbelsäule": {
+   "de": "die Wirbelsäule",
+   "uk": "хребет",
+   "ru": "позвоночник",
+   "def": "Achse des Körpers aus vielen Wirbeln."
+  },
+  "Wirbeltier": {
+   "de": "das Wirbeltier",
+   "uk": "хребетна тварина",
+   "ru": "позвоночное животное",
+   "def": "Tier mit Wirbelsäule (Säugetiere, Vögel, Fische, Amphibien, Reptilien)."
+  },
+  "Zehengänger": {
+   "de": "der Zehengänger",
+   "uk": "пальцехідна тварина",
+   "ru": "пальцеходящее животное",
+   "def": "Tier, das auf den Zehen läuft (Hund, Katze)."
+  },
+  "Zehenknochen": {
+   "de": "die Zehenknochen",
+   "uk": "фаланги пальців стопи",
+   "ru": "фаланги пальцев стопы",
+   "def": "Knochen der Zehen."
+  },
+  "Zehenspitzengänger": {
+   "de": "der Zehenspitzengänger",
+   "uk": "фалангохідна (копитна) тварина",
+   "ru": "фалангоходящее (копытное) животное",
+   "def": "Tier, das auf den Zehenspitzen im Huf läuft (Pferd, Rind, Schwein)."
+  }
+ },
+ "bones": {
+  "schaedel": {
+   "name": "Schädel",
+   "term": "Schädel",
+   "pos": "Kopf",
+   "func": "Schützt Gehirn und Sinnesorgane."
+  },
+  "unterkiefer": {
+   "name": "Unterkiefer",
+   "term": "Unterkiefer",
+   "pos": "Kopf, unten",
+   "func": "Einziger beweglicher Schädelknochen; zum Kauen und Beißen."
+  },
+  "halswirbel": {
+   "name": "Halswirbel",
+   "term": "Halswirbel",
+   "pos": "Hals",
+   "func": "Tragen und bewegen den Kopf."
+  },
+  "brustwirbel": {
+   "name": "Brustwirbel",
+   "term": "Brustwirbel",
+   "pos": "Rücken über dem Brustkorb",
+   "func": "Tragen die Rippen."
+  },
+  "lendenwirbel": {
+   "name": "Lendenwirbel",
+   "term": "Lendenwirbel",
+   "pos": "Rücken zwischen Brustkorb und Becken",
+   "func": "Tragen viel Gewicht; kräftige Wirbel."
+  },
+  "kreuzbein": {
+   "name": "Kreuzbein",
+   "term": "Kreuzbein",
+   "pos": "zwischen den Beckenknochen",
+   "func": "Verwachsene Wirbel; verbinden die Wirbelsäule mit dem Becken."
+  },
+  "schwanzwirbel": {
+   "name": "Schwanzwirbel",
+   "term": "Schwanzwirbel",
+   "pos": "Schwanz",
+   "func": "Bilden den Schwanz; Gleichgewicht und Verständigung."
+  },
+  "steissbein": {
+   "name": "Steißbein",
+   "term": "Steißbein",
+   "pos": "unteres Ende der Wirbelsäule",
+   "func": "Ansatz für Muskeln und Bänder."
+  },
+  "rippen": {
+   "name": "Rippen",
+   "term": "Rippe",
+   "pos": "Brust",
+   "func": "Schützen Herz und Lunge; helfen beim Atmen."
+  },
+  "brustbein": {
+   "name": "Brustbein",
+   "term": "Brustbein",
+   "pos": "Brust, vorne/unten",
+   "func": "Vordere Verbindung der Rippen."
+  },
+  "schulterblatt": {
+   "name": "Schulterblatt",
+   "term": "Schulterblatt",
+   "pos": "seitlich am Brustkorb, Schulter",
+   "func": "Trägt das Schultergelenk; Ansatz für Muskeln."
+  },
+  "schluesselbein": {
+   "name": "Schlüsselbein",
+   "term": "Schlüsselbein",
+   "pos": "vorne an der Schulter",
+   "func": "Verbindet Schulterblatt und Brustbein."
+  },
+  "oberarm": {
+   "name": "Oberarmknochen",
+   "term": "Oberarmknochen",
+   "pos": "zwischen Schulter und Ellenbogen",
+   "func": "Verbindet Schulter- und Ellenbogengelenk."
+  },
+  "elle": {
+   "name": "Elle",
+   "term": "Elle",
+   "pos": "Unterarm, Kleinfingerseite",
+   "func": "Unterarmknochen; bildet die Ellenbogenspitze."
+  },
+  "speiche": {
+   "name": "Speiche",
+   "term": "Speiche",
+   "pos": "Unterarm, Daumenseite",
+   "func": "Unterarmknochen; dreht sich beim Wenden der Hand."
+  },
+  "handwurzel": {
+   "name": "Handwurzelknochen",
+   "term": "Handwurzelknochen",
+   "pos": "zwischen Unterarm und Mittelhand",
+   "func": "Bewegliche Verbindung zwischen Unterarm und Hand/Pfote."
+  },
+  "mittelhand": {
+   "name": "Mittelhandknochen",
+   "term": "Mittelhandknochen",
+   "pos": "Hand bzw. Vorderpfote",
+   "func": "Bildet die Mittelhand bzw. die steile Vorderpfote."
+  },
+  "finger": {
+   "name": "Fingerknochen",
+   "term": "Fingerknochen",
+   "pos": "Finger bzw. Zehen des Vorderbeins",
+   "func": "Greifen beim Menschen; tragen bei Tieren das Gewicht."
+  },
+  "becken": {
+   "name": "Becken",
+   "term": "Becken",
+   "pos": "Hüfte",
+   "func": "Verbindet Hinterbeine und Wirbelsäule; trägt die Hüftgelenke."
+  },
+  "oberschenkel": {
+   "name": "Oberschenkelknochen",
+   "term": "Oberschenkelknochen",
+   "pos": "zwischen Hüfte und Knie",
+   "func": "Verbindet Hüft- und Kniegelenk."
+  },
+  "kniescheibe": {
+   "name": "Kniescheibe",
+   "term": "Kniescheibe",
+   "pos": "vorne am Knie",
+   "func": "Schützt das Knie; liegt in der Sehne des Oberschenkelmuskels."
+  },
+  "schienbein": {
+   "name": "Schienbein",
+   "term": "Schienbein",
+   "pos": "Unterschenkel, vorne/innen",
+   "func": "Trägt das Körpergewicht im Unterschenkel."
+  },
+  "wadenbein": {
+   "name": "Wadenbein",
+   "term": "Wadenbein",
+   "pos": "Unterschenkel, außen",
+   "func": "Dünner Unterschenkelknochen; Ansatz für Muskeln."
+  },
+  "fusswurzel": {
+   "name": "Fußwurzelknochen",
+   "term": "Fußwurzelknochen",
+   "pos": "Ferse/Sprunggelenk",
+   "func": "Verbindung zwischen Unterschenkel und Fuß; enthält das Fersenbein."
+  },
+  "mittelfuss": {
+   "name": "Mittelfußknochen",
+   "term": "Mittelfußknochen",
+   "pos": "Fuß bzw. Hinterpfote",
+   "func": "Bildet den Mittelfuß."
+  },
+  "zehen": {
+   "name": "Zehenknochen",
+   "term": "Zehenknochen",
+   "pos": "Zehen des Hinterbeins",
+   "func": "Berühren beim Laufen den Boden (Zehen- und Zehenspitzengänger)."
+  }
+ },
+ "notes": {
+  "pferd": {
+   "mittelhand": "Beim Pferd: ein langes Röhrbein (Mittelhandknochen III) mit zwei dünnen Griffelbeinen.",
+   "mittelfuss": "Beim Pferd: Röhrbein des Hinterbeins (Mittelfußknochen III) mit Griffelbeinen.",
+   "finger": "Beim Pferd: Fesselbein, Kronbein und Hufbein – das Hufbein steckt im Huf.",
+   "zehen": "Beim Pferd: Fesselbein, Kronbein und Hufbein im Huf.",
+   "elle": "Beim Pferd zurückgebildet und mit der Speiche verwachsen; nur der Ellenbogenhöcker ist kräftig.",
+   "wadenbein": "Beim Pferd stark zurückgebildet.",
+   "handwurzel": "Beim Pferd das sogenannte Vorderknie.",
+   "fusswurzel": "Beim Pferd das Sprunggelenk mit dem hoch stehenden Fersenbein (Sprungbeinhöcker).",
+   "halswirbel": "Auch das Pferd hat 7 Halswirbel – jeder ist sehr lang.",
+   "brustwirbel": "Pferd: 18 Brustwirbel, 18 Rippenpaare.",
+   "lendenwirbel": "Pferd: meist 6 Lendenwirbel."
+  },
+  "hund": {
+   "brustwirbel": "Hund: 13 Brustwirbel, 13 Rippenpaare.",
+   "lendenwirbel": "Hund: 7 Lendenwirbel.",
+   "fusswurzel": "Die Ferse steht beim Zehengänger hoch: das nach hinten zeigende Gelenk ist das Sprunggelenk, nicht das Knie.",
+   "finger": "Vorderpfote: 5 Zehen; die innere (Wolfskralle) berührt den Boden nicht.",
+   "zehen": "Hinterpfote: meist 4 Zehen.",
+   "schwanzwirbel": "Hund: etwa 20–23 Schwanzwirbel."
+  },
+  "katze": {
+   "brustwirbel": "Katze: 13 Brustwirbel, 13 Rippenpaare.",
+   "lendenwirbel": "Katze: 7 Lendenwirbel – die Wirbelsäule ist sehr biegsam.",
+   "schluesselbein": "Bei der Katze winzig, liegt frei in den Muskeln.",
+   "fusswurzel": "Die Ferse steht hoch – Zehengänger.",
+   "finger": "Vorderpfote: 5 Zehen, Krallen einziehbar.",
+   "zehen": "Hinterpfote: 4 Zehen."
+  },
+  "mensch": {
+   "brustwirbel": "Mensch: 12 Brustwirbel, 12 Rippenpaare.",
+   "lendenwirbel": "Mensch: 5 Lendenwirbel.",
+   "oberschenkel": "Längster Knochen des Menschen.",
+   "steissbein": "Rest der Schwanzwirbelsäule.",
+   "finger": "Daumen: 2 Glieder, andere Finger: 3 Glieder.",
+   "handwurzel": "8 Handwurzelknochen.",
+   "fusswurzel": "7 Fußwurzelknochen, darunter das Fersenbein."
+  }
+ }
+}
