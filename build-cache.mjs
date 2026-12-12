@@ -10,6 +10,7 @@ import path from 'node:path';
 const root=path.dirname(fileURLToPath(import.meta.url));
 const file=name=>path.join(root,name);
 const read=name=>fs.readFileSync(file(name));
+fs.writeFileSync(file('install.webmanifest'),read('manifest.webmanifest'));
 const ADAPTER='learning-sync-device.js';
 fs.writeFileSync(file(ADAPTER),read('learning-sync.js'));
 fs.writeFileSync(file('learning-sync-api4.js'),read('learning-sync.js'));
@@ -20,7 +21,7 @@ const versioned=['pwa.js',ADAPTER,'learning-assessments.js',
   ...fs.readdirSync(file('content/modules')).filter(f=>f.endsWith('.json')).sort().map(f=>'content/modules/'+f),
   ...fs.readdirSync(file('img/atlas')).filter(f=>/\.(jpg|png|webp)$/.test(f)).sort().map(f=>'img/atlas/'+f)];
 // Fixed URLs (install identity of the PWA must not change).
-const fixed=['vendor/jsQR-1.4.0.js','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+const fixed=['vendor/jsQR-1.4.0.js','manifest.webmanifest','install.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 const pages=['index.html','tierwelt.html'];
 const normalize=html=>html.replace(/\?v=[\w.-]+/g,'?v=').replace(/<meta name="bioquest-build" content="[^"]*">/,'');
 const hash=crypto.createHash('sha256');
